@@ -1,0 +1,12 @@
+# Render.com blueprint. A persistent disk and an always-on (paid) instance are needed so data and reminders survive.
+services:
+  - type: web
+    name: ai-fullstack-tracker
+    runtime: docker
+    plan: starter
+    disk: {name: data, mountPath: /data, sizeGB: 1}
+    envVars:
+      - {key: SECRET_KEY, generateValue: true}
+      - {key: ADMIN_PASSWORD, sync: false}
+      - {key: OPENROUTER_API_KEY, sync: false}
+      - {key: LLM_MODEL, value: openai/gpt-4o-mini}

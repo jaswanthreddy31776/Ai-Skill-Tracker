@@ -1,0 +1,4927 @@
+{
+ "phases": [
+  {
+   "slug": "p1",
+   "name": "Python, Git & DSA",
+   "outcome": "Python mini-project on GitHub",
+   "project": "Build a Python-based application using OOP, file handling, exception handling and GitHub.",
+   "goal": "Interview target: solve basic and intermediate Python and DSA problems independently.",
+   "res": [],
+   "skills": [
+    {
+     "slug": "py",
+     "name": "Python",
+     "primary": "Corey Schafer",
+     "backup": "CodeWithHarry (Hindi)",
+     "extra": "",
+     "docs": "https://docs.python.org/3/tutorial/",
+     "mcq": [
+      {
+       "q": "What do *args and **kwargs collect?",
+       "correct": "Extra positional args as a tuple, and keyword args as a dict",
+       "wrong": [
+        "Two lists of integers",
+        "Global variables",
+        "Only keyword args as a list"
+       ]
+      },
+      {
+       "q": "Which statement about lists and tuples is true?",
+       "correct": "Lists are mutable, tuples are immutable",
+       "wrong": [
+        "Tuples can be appended to",
+        "Lists are immutable",
+        "Both are immutable"
+       ]
+      },
+      {
+       "q": "What does super().__init__() do in a subclass?",
+       "correct": "Calls the parent class initializer",
+       "wrong": [
+        "Deletes the parent class",
+        "Creates a second instance",
+        "Imports the parent module"
+       ]
+      },
+      {
+       "q": "Which block always runs, exception or not?",
+       "correct": "finally",
+       "wrong": [
+        "else",
+        "except",
+        "pass"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Explain the mutable default argument pitfall.",
+       "a": "A default like def f(x=[]) is created once at definition time, so every call shares the same list. Use None and create the list inside the function."
+      },
+      {
+       "q": "Instance method vs classmethod vs staticmethod?",
+       "a": "Instance methods get self, classmethods get cls and can build alternative constructors, staticmethods get neither and are just namespaced functions."
+      },
+      {
+       "q": "How does Python handle polymorphism?",
+       "a": "Through duck typing and method overriding: any object with the right method works, and subclasses override parent behavior."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Functions, arguments & recursion",
+       "days": 1,
+       "topics": "Defining functions; positional, keyword and default arguments; *args and **kwargs; return values; scope; recursion basics"
+      },
+      {
+       "name": "OOP: classes & objects",
+       "days": 1,
+       "topics": "Classes, objects, __init__, attributes, methods, encapsulation"
+      },
+      {
+       "name": "Inheritance & polymorphism",
+       "days": 1,
+       "topics": "Single and multiple inheritance, super(), method overriding, duck typing"
+      },
+      {
+       "name": "Exception & file handling",
+       "days": 1,
+       "topics": "try / except / else / finally, custom exceptions, reading and writing files, the with statement"
+      },
+      {
+       "name": "Modules, packages & virtual environments",
+       "days": 1,
+       "topics": "import system, packages, pip, venv, requirements.txt"
+      },
+      {
+       "name": "Core revision: variables, data types, operators, conditions & loops",
+       "days": 1,
+       "topics": "Variables, data types and operators; if / elif / else; for and while loops"
+      },
+      {
+       "name": "Lists, tuples, sets & dictionaries",
+       "days": 1,
+       "topics": "Mutable vs immutable, common methods, slicing, dictionary patterns"
+      },
+      {
+       "name": "Strings, comprehensions & lambdas",
+       "days": 1,
+       "topics": "String methods and formatting, list / dict comprehensions, lambda, map, filter"
+      },
+      {
+       "name": "JSON, CSV, the os module & dunder methods",
+       "days": 1,
+       "topics": "json and csv modules, os and pathlib, __str__, __repr__, __len__, properties"
+      },
+      {
+       "name": "Python revision & problem set",
+       "days": 1,
+       "topics": "Re-solve the week's exercises without notes"
+      }
+     ]
+    },
+    {
+     "slug": "apy",
+     "name": "Advanced Python",
+     "primary": "Corey Schafer",
+     "backup": "Krish Naik (Python for AI)",
+     "extra": "",
+     "docs": "https://docs.python.org/3/",
+     "mcq": [
+      {
+       "q": "What does the yield keyword do?",
+       "correct": "Pauses a function and returns a value lazily, keeping its state",
+       "wrong": [
+        "Ends the program",
+        "Raises an exception",
+        "Imports a module"
+       ]
+      },
+      {
+       "q": "What is a decorator?",
+       "correct": "A callable that wraps another function to add behavior",
+       "wrong": [
+        "A comment style",
+        "A kind of class variable",
+        "A type of loop"
+       ]
+      },
+      {
+       "q": "Which special methods does the with statement call?",
+       "correct": "__enter__ and __exit__",
+       "wrong": [
+        "__init__ and __del__",
+        "__call__ and __new__",
+        "__get__ and __set__"
+       ]
+      },
+      {
+       "q": "What does the GIL in CPython do?",
+       "correct": "Lets only one thread run Python bytecode at a time",
+       "wrong": [
+        "Locks all files",
+        "Speeds up multiprocessing",
+        "Prevents garbage collection"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Threads vs asyncio vs multiprocessing: when to use each?",
+       "a": "Threads for blocking I/O with simple code, asyncio for many concurrent I/O tasks, multiprocessing for CPU-bound work because it avoids the GIL."
+      },
+      {
+       "q": "Generator vs list: what is the benefit?",
+       "a": "A generator produces items lazily, so memory stays constant and work only happens when an item is requested."
+      },
+      {
+       "q": "How do you write a decorator that keeps the original function name?",
+       "a": "Wrap with functools.wraps(func) inside the decorator so __name__ and the docstring are preserved."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Iterators & generators",
+       "days": 1,
+       "topics": "iter and next, yield, generator expressions, lazy evaluation"
+      },
+      {
+       "name": "Decorators",
+       "days": 1,
+       "topics": "Closures, functools.wraps, decorators with arguments"
+      },
+      {
+       "name": "Context managers",
+       "days": 1,
+       "topics": "with, __enter__ and __exit__, contextlib"
+      },
+      {
+       "name": "Type hints & dataclasses",
+       "days": 1,
+       "topics": "typing, Optional and Union, mypy basics, @dataclass"
+      },
+      {
+       "name": "Threads & multiprocessing",
+       "days": 1,
+       "topics": "GIL, threading, multiprocessing, concurrent.futures"
+      },
+      {
+       "name": "Asynchronous programming: async / await",
+       "days": 1,
+       "topics": "Event loop, coroutines, tasks, asyncio.gather"
+      },
+      {
+       "name": "Testing with pytest & logging",
+       "days": 1,
+       "topics": "Writing tests, fixtures, the logging module, debugging"
+      }
+     ]
+    },
+    {
+     "slug": "git",
+     "name": "Git, GitHub & developer tools",
+     "primary": "freeCodeCamp",
+     "backup": "Apna College",
+     "extra": "",
+     "docs": "https://git-scm.com/doc",
+     "mcq": [
+      {
+       "q": "How does git fetch differ from git pull?",
+       "correct": "Fetch downloads changes without merging; pull fetches and merges",
+       "wrong": [
+        "They are identical",
+        "Fetch deletes local commits",
+        "Pull only works offline"
+       ]
+      },
+      {
+       "q": "Which command creates a branch and switches to it?",
+       "correct": "git switch -c name",
+       "wrong": [
+        "git branch -d name",
+        "git merge name",
+        "git stash name"
+       ]
+      },
+      {
+       "q": "What does git rebase do?",
+       "correct": "Replays your commits on top of another base commit",
+       "wrong": [
+        "Deletes the remote",
+        "Squashes all branches",
+        "Resets the working tree to empty"
+       ]
+      },
+      {
+       "q": "What is Postman mainly used for?",
+       "correct": "Testing and documenting HTTP APIs",
+       "wrong": [
+        "Editing images",
+        "Hosting databases",
+        "Compiling Python"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Merge vs rebase: which and when?",
+       "a": "Merge keeps history and creates a merge commit; rebase rewrites your branch for a linear history. Rebase local work, merge shared branches."
+      },
+      {
+       "q": "How do you resolve a merge conflict?",
+       "a": "Open the conflicted files, choose or combine the changes between the markers, git add the files, and continue the merge or rebase."
+      },
+      {
+       "q": "What belongs in a good README?",
+       "a": "What the project does, a screenshot, how to run it, the tech stack, and how to test it."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Git basics: init, add, commit, branch",
+       "days": 1,
+       "topics": "Repository, staging area, commits, branches, .gitignore"
+      },
+      {
+       "name": "Merge, rebase & conflict resolution",
+       "days": 1,
+       "topics": "Merge vs rebase, resolving conflicts, stash, reset"
+      },
+      {
+       "name": "GitHub: remotes, forks, pull requests & README",
+       "days": 1,
+       "topics": "Push and pull, forks, PR workflow, issues, a strong README"
+      },
+      {
+       "name": "Developer tools: VS Code, Jupyter Notebook, Postman & Linux terminal",
+       "days": 1,
+       "topics": "VS Code debugger and extensions; Jupyter cells; Postman collections; ls, cd, grep, chmod, pipes"
+      }
+     ]
+    },
+    {
+     "slug": "p1pj",
+     "name": "Phase project: Python mini-project",
+     "primary": "Corey Schafer",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "",
+     "mcq": [],
+     "iv": [
+      {
+       "q": "Walk me through your project and its structure.",
+       "a": "Describe the problem, the modules, the data flow, and one design choice you would defend."
+      },
+      {
+       "q": "What was the hardest bug and how did you find it?",
+       "a": "Name the symptom, how you isolated it (logs, tests, debugger), and the fix."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Python mini-project: design, build, test & publish",
+       "days": 4,
+       "topics": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "p2",
+   "name": "Frontend development",
+   "outcome": "Responsive site and AI chat frontend",
+   "project": "Build a responsive AI chat interface with login, chat history, file upload and API integration (React + TypeScript + Tailwind CSS).",
+   "goal": "",
+   "res": [],
+   "skills": [
+    {
+     "slug": "html",
+     "name": "HTML & CSS",
+     "primary": "SuperSimpleDev",
+     "backup": "freeCodeCamp",
+     "extra": "Kevin Powell (CSS layouts, Flexbox & Grid)",
+     "docs": "https://developer.mozilla.org/docs/Learn_web_development",
+     "mcq": [
+      {
+       "q": "Which declaration turns an element into a flex container?",
+       "correct": "display: flex",
+       "wrong": [
+        "flex: container",
+        "position: flex",
+        "layout: flex"
+       ]
+      },
+      {
+       "q": "Order of the box model from inside to outside?",
+       "correct": "Content, padding, border, margin",
+       "wrong": [
+        "Margin, border, padding, content",
+        "Content, margin, border, padding",
+        "Padding, content, margin, border"
+       ]
+      },
+      {
+       "q": "Which element is the semantic choice for a group of navigation links?",
+       "correct": "<nav>",
+       "wrong": [
+        "<div>",
+        "<section>",
+        "<span>"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Flexbox vs Grid?",
+       "a": "Flexbox lays out in one dimension (row or column); Grid lays out in two dimensions. Use Flexbox for components, Grid for page layout."
+      },
+      {
+       "q": "How does CSS specificity work?",
+       "a": "Inline styles beat IDs, IDs beat classes, classes beat elements; equal specificity is decided by source order."
+      },
+      {
+       "q": "How do you make a layout responsive?",
+       "a": "Fluid units, flex/grid wrapping, media queries or container queries, and a mobile-first approach."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Semantic HTML, tables & accessibility basics",
+       "days": 1,
+       "topics": "Semantic tags, tables, alt text, ARIA basics, keyboard access"
+      },
+      {
+       "name": "Forms & validation",
+       "days": 1,
+       "topics": "Inputs, labels, built-in validation, patterns, required fields"
+      },
+      {
+       "name": "CSS selectors, box model & Flexbox",
+       "days": 1,
+       "topics": "Selectors and specificity, box model, flex containers and items"
+      },
+      {
+       "name": "CSS Grid",
+       "days": 1,
+       "topics": "Grid templates, areas, auto-fit and minmax, gap"
+      },
+      {
+       "name": "Responsive design & media queries",
+       "days": 1,
+       "topics": "Mobile-first, breakpoints, fluid units, responsive images"
+      },
+      {
+       "name": "Animations, transitions & CSS variables",
+       "days": 1,
+       "topics": "transition, keyframes, transforms, custom properties"
+      }
+     ]
+    },
+    {
+     "slug": "js",
+     "name": "JavaScript",
+     "primary": "SuperSimpleDev",
+     "backup": "Chai aur Code (Hindi)",
+     "extra": "",
+     "docs": "https://developer.mozilla.org/docs/Web/JavaScript",
+     "mcq": [
+      {
+       "q": "What does typeof null return?",
+       "correct": "\"object\"",
+       "wrong": [
+        "\"null\"",
+        "\"undefined\"",
+        "\"number\""
+       ]
+      },
+      {
+       "q": "When does Promise.all reject?",
+       "correct": "As soon as any one promise rejects",
+       "wrong": [
+        "Only when all reject",
+        "Never",
+        "After the slowest promise"
+       ]
+      },
+      {
+       "q": "What is the difference between == and ===?",
+       "correct": "=== compares without type coercion",
+       "wrong": [
+        "=== is slower and compares references only",
+        "They are the same",
+        "== compares types only"
+       ]
+      },
+      {
+       "q": "Which declaration is block scoped and cannot be reassigned?",
+       "correct": "const",
+       "wrong": [
+        "var",
+        "function",
+        "global"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Explain the JavaScript event loop.",
+       "a": "The call stack runs synchronous code; async callbacks wait in queues, and microtasks (promises) run before macrotasks (timers) once the stack is empty."
+      },
+      {
+       "q": "What is a closure?",
+       "a": "A function that remembers variables from the scope where it was created, even after that scope has finished."
+      },
+      {
+       "q": "var vs let vs const?",
+       "a": "var is function scoped and hoisted; let and const are block scoped; const prevents reassignment of the binding."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Variables, functions, arrays & objects",
+       "days": 1,
+       "topics": "let / const, functions and arrow functions, array methods, objects and destructuring"
+      },
+      {
+       "name": "DOM manipulation & events",
+       "days": 1,
+       "topics": "Selecting and changing elements, event listeners, event delegation"
+      },
+      {
+       "name": "Promises & async / await",
+       "days": 1,
+       "topics": "Promise chains, async functions, error propagation"
+      },
+      {
+       "name": "Fetch API & error handling",
+       "days": 1,
+       "topics": "fetch, JSON, HTTP errors, try / catch, loading states"
+      },
+      {
+       "name": "Modules, closures & ES6+ features",
+       "days": 1,
+       "topics": "import / export, closures, spread and rest, optional chaining"
+      }
+     ]
+    },
+    {
+     "slug": "ts",
+     "name": "TypeScript",
+     "primary": "Codevolution",
+     "backup": "Net Ninja",
+     "extra": "",
+     "docs": "https://www.typescriptlang.org/docs/",
+     "mcq": [
+      {
+       "q": "What does the unknown type force you to do?",
+       "correct": "Narrow the type before using the value",
+       "wrong": [
+        "Nothing, it is the same as any",
+        "Convert it to string",
+        "Declare it as a class"
+       ]
+      },
+      {
+       "q": "What are generics used for?",
+       "correct": "Writing reusable code that stays type safe",
+       "wrong": [
+        "Running code faster",
+        "Generating random types",
+        "Declaring global variables"
+       ]
+      },
+      {
+       "q": "What does the TypeScript compiler produce?",
+       "correct": "Plain JavaScript",
+       "wrong": [
+        "Machine code",
+        "Python",
+        "WebAssembly only"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "any vs unknown?",
+       "a": "any turns off checking; unknown is the safe version that must be narrowed first."
+      },
+      {
+       "q": "interface vs type alias?",
+       "a": "Both describe shapes; interfaces can be merged and extended, type aliases can name unions and other non-object types."
+      },
+      {
+       "q": "Name three utility types and what they do.",
+       "a": "Partial makes all properties optional, Pick selects some properties, Omit removes some."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Types, interfaces & unions",
+       "days": 1,
+       "topics": "Primitive types, interfaces, type aliases, unions and literals"
+      },
+      {
+       "name": "Functions & generics",
+       "days": 1,
+       "topics": "Typed functions, generic functions and types, utility types"
+      },
+      {
+       "name": "Type safety & React with TypeScript",
+       "days": 1,
+       "topics": "Narrowing, tsconfig, typing props, state and hooks in React"
+      }
+     ]
+    },
+    {
+     "slug": "react",
+     "name": "React",
+     "primary": "Codevolution",
+     "backup": "Net Ninja",
+     "extra": "",
+     "docs": "https://react.dev/learn",
+     "mcq": [
+      {
+       "q": "Which hook runs side effects after render?",
+       "correct": "useEffect",
+       "wrong": [
+        "useMemo",
+        "useRef",
+        "useId"
+       ]
+      },
+      {
+       "q": "Why do list items need a key?",
+       "correct": "React uses it to identify which items changed",
+       "wrong": [
+        "To style the item",
+        "To sort the list",
+        "To make it clickable"
+       ]
+      },
+      {
+       "q": "What triggers a React re-render?",
+       "correct": "A state or props change",
+       "wrong": [
+        "Any console.log",
+        "Editing a CSS file",
+        "Using const"
+       ]
+      },
+      {
+       "q": "Props are...",
+       "correct": "Read-only inputs passed from a parent",
+       "wrong": [
+        "Mutable local state",
+        "Global variables",
+        "CSS classes"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "What is the virtual DOM?",
+       "a": "An in-memory tree React diffs against the previous one so it can apply only the minimal real DOM updates."
+      },
+      {
+       "q": "Why do dependency arrays matter in useEffect?",
+       "a": "They control when the effect re-runs; wrong dependencies cause stale values or infinite loops."
+      },
+      {
+       "q": "Controlled vs uncontrolled inputs?",
+       "a": "Controlled inputs get their value from React state; uncontrolled inputs keep it in the DOM and are read through a ref."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Components, props & JSX",
+       "days": 1,
+       "topics": "Function components, props, children, conditional rendering"
+      },
+      {
+       "name": "State management & hooks: useState and useEffect",
+       "days": 1,
+       "topics": "useState, useEffect, useRef, useMemo, rules of hooks"
+      },
+      {
+       "name": "React Router & forms",
+       "days": 1,
+       "topics": "Routes, nested routes, controlled forms, validation"
+      },
+      {
+       "name": "Context API & API integration",
+       "days": 1,
+       "topics": "Context provider, fetching data, loading and error states"
+      },
+      {
+       "name": "Redux Toolkit or Zustand",
+       "days": 1,
+       "topics": "Global state, slices or stores, selectors, async actions"
+      }
+     ]
+    },
+    {
+     "slug": "next",
+     "name": "Next.js",
+     "primary": "Vercel",
+     "backup": "Net Ninja",
+     "extra": "",
+     "docs": "https://nextjs.org/learn",
+     "mcq": [
+      {
+       "q": "What is the default component type in the Next.js App Router?",
+       "correct": "Server Component",
+       "wrong": [
+        "Client Component",
+        "Web Worker",
+        "Static HTML only"
+       ]
+      },
+      {
+       "q": "Which file defines a route page in the App Router?",
+       "correct": "page.tsx",
+       "wrong": [
+        "index.html",
+        "route.css",
+        "main.tsx"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "SSR vs SSG vs CSR?",
+       "a": "SSR renders per request on the server, SSG renders at build time, CSR renders in the browser. Choose by freshness and SEO needs."
+      },
+      {
+       "q": "What do Server Components give you?",
+       "a": "Less client JavaScript, direct data access on the server, and faster initial loads."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "App Router, Server & Client Components, routing & SEO",
+       "days": 1,
+       "topics": "File-based routing, layouts, server vs client components, metadata for SEO"
+      },
+      {
+       "name": "Server-side rendering, API routes & server actions",
+       "days": 1,
+       "topics": "SSR, route handlers, server actions, deployment"
+      }
+     ]
+    },
+    {
+     "slug": "tw",
+     "name": "Tailwind CSS",
+     "primary": "Traversy Media",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://tailwindcss.com/docs",
+     "mcq": [
+      {
+       "q": "What is Tailwind's approach?",
+       "correct": "Compose designs with small utility classes",
+       "wrong": [
+        "Write one big stylesheet",
+        "Use inline JavaScript styles",
+        "Generate HTML from Markdown"
+       ]
+      },
+      {
+       "q": "What does md:flex mean?",
+       "correct": "Apply flex from the md breakpoint and up",
+       "wrong": [
+        "Apply flex only at medium height",
+        "Disable flex on md",
+        "Make a flex of size md"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Pros and cons of utility-first CSS?",
+       "a": "Fast to build and consistent, no naming; but long class lists, so extract components to keep markup readable."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Utility classes, responsive variants & dark mode",
+       "days": 1,
+       "topics": ""
+      }
+     ]
+    },
+    {
+     "slug": "p2pj",
+     "name": "Phase project: AI chat interface",
+     "primary": "SuperSimpleDev",
+     "backup": "Codevolution",
+     "extra": "",
+     "docs": "",
+     "mcq": [],
+     "iv": [
+      {
+       "q": "How did you structure state for conversation history?",
+       "a": "Describe the shape of messages, where state lives, and how you persisted it."
+      },
+      {
+       "q": "How did you make the UI responsive and accessible?",
+       "a": "Mention fluid layout, breakpoints, keyboard focus, labels and contrast."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "AI chat interface: login, history, upload, responsive",
+       "days": 3,
+       "topics": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "p3",
+   "name": "Backend & databases",
+   "outcome": "Backend app, then full-stack app",
+   "project": "Build a complete user-management or task-management system using React, FastAPI and PostgreSQL.",
+   "goal": "",
+   "res": [],
+   "skills": [
+    {
+     "slug": "rest",
+     "name": "REST APIs & HTTP",
+     "primary": "freeCodeCamp",
+     "backup": "Gate Smashers",
+     "extra": "",
+     "docs": "https://developer.mozilla.org/docs/Web/HTTP",
+     "mcq": [
+      {
+       "q": "Which HTTP method is idempotent by definition?",
+       "correct": "PUT",
+       "wrong": [
+        "POST",
+        "PATCH always",
+        "CONNECT"
+       ]
+      },
+      {
+       "q": "What does 201 mean?",
+       "correct": "Created",
+       "wrong": [
+        "Unauthorized",
+        "Not found",
+        "Redirect"
+       ]
+      },
+      {
+       "q": "401 vs 403?",
+       "correct": "401 means not authenticated, 403 means not allowed",
+       "wrong": [
+        "They are the same",
+        "401 is a server error",
+        "403 means not found"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "What makes an API RESTful?",
+       "a": "Resource-oriented URLs, standard HTTP verbs and status codes, statelessness, and a uniform interface."
+      },
+      {
+       "q": "PUT vs PATCH?",
+       "a": "PUT replaces the whole resource, PATCH changes part of it."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "HTTP methods, headers & status codes",
+       "days": 1,
+       "topics": "GET, POST, PUT, PATCH, DELETE, headers, status codes, CORS"
+      },
+      {
+       "name": "REST API architecture: resources, versioning & pagination",
+       "days": 1,
+       "topics": "Resource design, versioning, pagination, error format, API documentation"
+      }
+     ]
+    },
+    {
+     "slug": "fapi",
+     "name": "FastAPI",
+     "primary": "BugBytes",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://fastapi.tiangolo.com/tutorial/",
+     "mcq": [
+      {
+       "q": "What does FastAPI use for request validation?",
+       "correct": "Pydantic",
+       "wrong": [
+        "Marshmallow only",
+        "Regex",
+        "jQuery"
+       ]
+      },
+      {
+       "q": "How do you share logic like auth across endpoints?",
+       "correct": "Depends()",
+       "wrong": [
+        "global variables",
+        "copy and paste",
+        "import *"
+       ]
+      },
+      {
+       "q": "Where are the auto-generated interactive docs by default?",
+       "correct": "/docs",
+       "wrong": [
+        "/swagger.html",
+        "/help",
+        "/api"
+       ]
+      },
+      {
+       "q": "When is async def useful?",
+       "correct": "For I/O-bound work like database or HTTP calls",
+       "wrong": [
+        "For CPU-heavy math",
+        "Never",
+        "Only for GET requests"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How does JWT authentication work in FastAPI?",
+       "a": "The user logs in, the server signs a token, the client sends it in the Authorization header, and a dependency verifies it and returns the user."
+      },
+      {
+       "q": "sync vs async endpoints in FastAPI?",
+       "a": "Sync endpoints run in a thread pool; async endpoints run on the event loop and must not block it."
+      },
+      {
+       "q": "What is middleware and what have you used it for?",
+       "a": "Code that wraps every request/response, e.g. CORS, logging, timing, or auth checks."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Routing, path & query parameters, API docs",
+       "days": 1,
+       "topics": "Routers, path and query params, auto-generated Swagger docs"
+      },
+      {
+       "name": "Pydantic models & validation",
+       "days": 1,
+       "topics": "Request and response models, validators, settings"
+      },
+      {
+       "name": "Dependency injection with Depends",
+       "days": 1,
+       "topics": "Reusable dependencies, database sessions, current user"
+      },
+      {
+       "name": "Authentication & authorization: JWT & OAuth fundamentals",
+       "days": 1,
+       "topics": "Password hashing, JWT, OAuth2 password flow, roles and permissions"
+      },
+      {
+       "name": "Async APIs, middleware, error handling & background jobs",
+       "days": 1,
+       "topics": "async endpoints, middleware, CORS, exception handlers, BackgroundTasks"
+      }
+     ]
+    },
+    {
+     "slug": "pg",
+     "name": "PostgreSQL & SQL",
+     "primary": "freeCodeCamp",
+     "backup": "Alex The Analyst",
+     "extra": "",
+     "docs": "https://www.postgresql.org/docs/current/tutorial.html",
+     "mcq": [
+      {
+       "q": "Which join returns only matching rows from both tables?",
+       "correct": "INNER JOIN",
+       "wrong": [
+        "LEFT JOIN",
+        "CROSS JOIN",
+        "FULL OUTER JOIN"
+       ]
+      },
+      {
+       "q": "How do you filter groups after GROUP BY?",
+       "correct": "HAVING",
+       "wrong": [
+        "WHERE",
+        "LIMIT",
+        "DISTINCT"
+       ]
+      },
+      {
+       "q": "What does an index trade off?",
+       "correct": "Faster reads for slower writes and more storage",
+       "wrong": [
+        "Faster writes for slower reads",
+        "Nothing",
+        "Security for speed"
+       ]
+      },
+      {
+       "q": "What does the \"I\" in ACID stand for?",
+       "correct": "Isolation",
+       "wrong": [
+        "Indexing",
+        "Integrity only",
+        "Immutability"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "What are window functions? Give an example.",
+       "a": "They compute across related rows without collapsing them, e.g. ROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC)."
+      },
+      {
+       "q": "How do you find a slow query?",
+       "a": "Use EXPLAIN ANALYZE, look for sequential scans on large tables, and add or fix indexes."
+      },
+      {
+       "q": "Explain transaction isolation levels.",
+       "a": "Read committed, repeatable read and serializable trade off anomalies (dirty, non-repeatable, phantom reads) against concurrency."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "SQL basics, joins & subqueries",
+       "days": 1,
+       "topics": "SELECT, WHERE, JOIN types, subqueries"
+      },
+      {
+       "name": "CTEs, aggregations & window functions",
+       "days": 1,
+       "topics": "WITH, GROUP BY, HAVING, ROW_NUMBER, RANK"
+      },
+      {
+       "name": "Indexing & query optimization",
+       "days": 1,
+       "topics": "B-tree indexes, EXPLAIN ANALYZE, avoiding sequential scans"
+      },
+      {
+       "name": "Transactions & database normalization",
+       "days": 1,
+       "topics": "BEGIN / COMMIT, isolation, 1NF to BCNF"
+      },
+      {
+       "name": "Schema design & connecting PostgreSQL to FastAPI",
+       "days": 1,
+       "topics": "Constraints, relations, connecting with SQLAlchemy"
+      }
+     ]
+    },
+    {
+     "slug": "sqla",
+     "name": "SQLAlchemy",
+     "primary": "BugBytes",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://docs.sqlalchemy.org/",
+     "mcq": [
+      {
+       "q": "What does an ORM do?",
+       "correct": "Maps classes to database tables",
+       "wrong": [
+        "Compiles SQL to C",
+        "Caches the browser",
+        "Hosts the database"
+       ]
+      },
+      {
+       "q": "What is Alembic used for?",
+       "correct": "Database schema migrations",
+       "wrong": [
+        "Password hashing",
+        "Template rendering",
+        "Load testing"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "What is the N+1 query problem?",
+       "a": "Loading a list then querying related rows one by one. Fix it with eager loading (joinedload or selectinload)."
+      },
+      {
+       "q": "How do you manage sessions in a web app?",
+       "a": "One session per request, created by a dependency, committed or rolled back, then closed."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "ORM models, sessions & queries",
+       "days": 1,
+       "topics": ""
+      },
+      {
+       "name": "Relationships & Alembic migrations",
+       "days": 1,
+       "topics": ""
+      }
+     ]
+    },
+    {
+     "slug": "mongo",
+     "name": "MongoDB",
+     "primary": "MongoDB University",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://www.mongodb.com/docs/manual/",
+     "mcq": [
+      {
+       "q": "How does MongoDB store data?",
+       "correct": "As BSON documents in collections",
+       "wrong": [
+        "As rows in tables",
+        "As key-value strings only",
+        "As CSV files"
+       ]
+      },
+      {
+       "q": "When is a document database a good fit?",
+       "correct": "Flexible, nested data with changing schema",
+       "wrong": [
+        "Heavy multi-table joins",
+        "Strict financial ledgers only",
+        "Never"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Embed vs reference in MongoDB?",
+       "a": "Embed data read together and bounded in size; reference when data is large, shared or changes independently."
+      },
+      {
+       "q": "SQL vs NoSQL: how do you choose?",
+       "a": "Pick SQL for relational integrity and joins, NoSQL for flexible schema and horizontal scale."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Collections, documents & CRUD",
+       "days": 1,
+       "topics": "insert, find, update, delete, projections"
+      },
+      {
+       "name": "Aggregation pipelines & indexes",
+       "days": 1,
+       "topics": "$match, $group, $lookup, compound indexes"
+      }
+     ]
+    },
+    {
+     "slug": "redis",
+     "name": "Redis",
+     "primary": "Redis official",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://redis.io/docs/",
+     "mcq": [
+      {
+       "q": "Where does Redis primarily keep its data?",
+       "correct": "In memory",
+       "wrong": [
+        "On a tape drive",
+        "Only in the browser",
+        "In S3"
+       ]
+      },
+      {
+       "q": "What does a TTL on a key do?",
+       "correct": "Expires the key after a set time",
+       "wrong": [
+        "Encrypts the key",
+        "Copies it",
+        "Locks it"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Explain the cache-aside pattern.",
+       "a": "Check the cache; on a miss read the database, store the result in the cache with a TTL, then return it."
+      },
+      {
+       "q": "How would you implement rate limiting with Redis?",
+       "a": "INCR a per-user key with an EXPIRE per window, and reject when the count exceeds the limit."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Key-value storage, caching & TTL",
+       "days": 1,
+       "topics": "Strings, hashes, lists, expiration, cache-aside"
+      },
+      {
+       "name": "Session storage, queues & rate-limiting patterns",
+       "days": 1,
+       "topics": "Sessions, simple queues, INCR with expiry for rate limits"
+      }
+     ]
+    },
+    {
+     "slug": "bk",
+     "name": "Backend engineering concepts",
+     "primary": "Hussein Nasser",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "",
+     "mcq": [
+      {
+       "q": "What is rate limiting for?",
+       "correct": "Protecting an API by capping requests per client",
+       "wrong": [
+        "Speeding up SQL joins",
+        "Compressing JSON",
+        "Hashing passwords"
+       ]
+      },
+      {
+       "q": "WebSockets provide...",
+       "correct": "A persistent two-way connection between client and server",
+       "wrong": [
+        "One-way file downloads",
+        "A database engine",
+        "A CSS layout system"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Monolith vs microservices: how do you choose?",
+       "a": "Start with a modular monolith for speed; split into microservices when teams or scaling needs demand independent deploys, accepting network and operational complexity."
+      },
+      {
+       "q": "How do you secure an API?",
+       "a": "Authenticate and authorize every request, validate input, use HTTPS, rate limit, keep secrets out of code and log security events."
+      },
+      {
+       "q": "When would you use a background job?",
+       "a": "For slow or retryable work such as emails, document processing or embeddings, so the request returns quickly."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Microservices fundamentals & WebSockets",
+       "days": 1,
+       "topics": "Monolith vs microservices, service communication, WebSocket connections"
+      },
+      {
+       "name": "API security, rate limiting, caching & background jobs",
+       "days": 1,
+       "topics": "Auth best practices, throttling, caching layers, task queues"
+      }
+     ]
+    },
+    {
+     "slug": "dbms",
+     "name": "DBMS theory",
+     "primary": "Gate Smashers",
+     "backup": "Neso Academy",
+     "extra": "",
+     "docs": "",
+     "mcq": [
+      {
+       "q": "What does Third Normal Form remove?",
+       "correct": "Transitive dependencies",
+       "wrong": [
+        "All foreign keys",
+        "Primary keys",
+        "Indexes"
+       ]
+      },
+      {
+       "q": "A primary key must be...",
+       "correct": "Unique and not null",
+       "wrong": [
+        "Only a number",
+        "Always composite",
+        "Nullable"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Explain ACID with an example.",
+       "a": "Transfer between accounts: atomic (both or neither), consistent (rules hold), isolated (concurrent transfers do not interfere), durable (committed data survives a crash)."
+      },
+      {
+       "q": "Why denormalize?",
+       "a": "To speed reads by avoiding joins, at the cost of redundancy and harder updates."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "ER modelling, normalization, ACID & deadlocks",
+       "days": 1,
+       "topics": "ER diagrams, normal forms, ACID, concurrency control"
+      }
+     ]
+    },
+    {
+     "slug": "pyt",
+     "name": "Pytest & API testing",
+     "primary": "BugBytes",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://docs.pytest.org/",
+     "mcq": [
+      {
+       "q": "What is a pytest fixture?",
+       "correct": "Reusable setup/teardown injected into tests",
+       "wrong": [
+        "A kind of assertion",
+        "A database",
+        "A plugin installer"
+       ]
+      },
+      {
+       "q": "Which FastAPI helper lets you call endpoints in tests?",
+       "correct": "TestClient",
+       "wrong": [
+        "Uvicorn.run",
+        "Depends",
+        "Router"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Unit vs integration tests?",
+       "a": "Unit tests check one piece in isolation with mocks; integration tests check pieces working together, such as API plus database."
+      },
+      {
+       "q": "When do you mock?",
+       "a": "External services, time, randomness and slow I/O, so tests stay fast and deterministic."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Pytest fixtures & API testing with TestClient",
+       "days": 1,
+       "topics": "Fixtures, parametrize, mocking, testing FastAPI endpoints"
+      }
+     ]
+    },
+    {
+     "slug": "p3pj",
+     "name": "Phase project: full-stack task manager",
+     "primary": "freeCodeCamp",
+     "backup": "BugBytes",
+     "extra": "",
+     "docs": "",
+     "mcq": [],
+     "iv": [
+      {
+       "q": "Draw the architecture of your full-stack app.",
+       "a": "Frontend, API, auth, database, and where caching or background jobs would go."
+      },
+      {
+       "q": "How did you design the database schema?",
+       "a": "Entities, relationships, keys, indexes and why."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "React + FastAPI + PostgreSQL full-stack app",
+       "days": 3,
+       "topics": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "p4",
+   "name": "Statistics, ML & Deep Learning",
+   "outcome": "ML prediction model, text classifier",
+   "project": "Customer churn prediction with model evaluation and a FastAPI endpoint.",
+   "goal": "",
+   "res": [],
+   "skills": [
+    {
+     "slug": "stat",
+     "name": "Statistics",
+     "primary": "StatQuest",
+     "backup": "CampusX (Hindi)",
+     "extra": "",
+     "docs": "",
+     "mcq": [
+      {
+       "q": "What does standard deviation measure?",
+       "correct": "Spread of the data around the mean",
+       "wrong": [
+        "The middle value",
+        "The most common value",
+        "The sample size"
+       ]
+      },
+      {
+       "q": "A very small p-value suggests...",
+       "correct": "Strong evidence against the null hypothesis",
+       "wrong": [
+        "The null is proven true",
+        "The data is wrong",
+        "No effect exists"
+       ]
+      },
+      {
+       "q": "Which statistic is robust to outliers?",
+       "correct": "Median",
+       "wrong": [
+        "Mean",
+        "Range",
+        "Variance"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Explain the central limit theorem.",
+       "a": "The distribution of sample means approaches a normal distribution as the sample size grows, regardless of the population distribution."
+      },
+      {
+       "q": "Type I vs Type II error?",
+       "a": "Type I is a false positive (rejecting a true null); Type II is a false negative (missing a real effect)."
+      },
+      {
+       "q": "Correlation vs causation?",
+       "a": "Two variables moving together does not mean one causes the other; confounders or reverse causation may explain it."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Descriptive statistics: mean, median, mode & standard deviation",
+       "days": 1,
+       "topics": "Central tendency, spread, outliers"
+      },
+      {
+       "name": "Probability & distributions",
+       "days": 1,
+       "topics": "Probability rules, Bayes theorem, normal, binomial and Poisson distributions"
+      },
+      {
+       "name": "Hypothesis testing & correlation",
+       "days": 1,
+       "topics": "Null and alternative, p-values, t-test, correlation"
+      },
+      {
+       "name": "Linear algebra fundamentals",
+       "days": 1,
+       "topics": "Vectors, matrices, dot product, eigenvalues intuition"
+      }
+     ]
+    },
+    {
+     "slug": "ds",
+     "name": "Data science: NumPy, Pandas & EDA",
+     "primary": "CampusX (Hindi)",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://pandas.pydata.org/docs/",
+     "mcq": [
+      {
+       "q": "What does NumPy broadcasting allow?",
+       "correct": "Operations on arrays of different shapes without copying",
+       "wrong": [
+        "Sending data over a network",
+        "Sorting large lists",
+        "Reading CSV faster"
+       ]
+      },
+      {
+       "q": "Which Pandas call aggregates by a column?",
+       "correct": "df.groupby(\"col\").agg(...)",
+       "wrong": [
+        "df.sortby(\"col\")",
+        "df.merge(\"col\")",
+        "df.pivot_all()"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you handle missing values?",
+       "a": "Check why they are missing, then drop, impute (mean, median, model-based) or flag them, depending on the amount and the model."
+      },
+      {
+       "q": "Why prefer vectorized operations over loops?",
+       "a": "They run in optimized C code and avoid per-row Python overhead."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "NumPy arrays & broadcasting",
+       "days": 1,
+       "topics": "Arrays, indexing, vectorization"
+      },
+      {
+       "name": "Pandas: DataFrames, groupby & merge",
+       "days": 1,
+       "topics": "Selection, groupby, merge, pivot"
+      },
+      {
+       "name": "Data cleaning & feature engineering",
+       "days": 1,
+       "topics": "Missing values, outliers, encoding, scaling, new features"
+      },
+      {
+       "name": "EDA & visualization with Matplotlib and Seaborn",
+       "days": 2,
+       "topics": "Distributions, correlations, plots that answer questions"
+      }
+     ]
+    },
+    {
+     "slug": "ml",
+     "name": "Machine learning",
+     "primary": "Krish Naik",
+     "backup": "CampusX (Hindi)",
+     "extra": "",
+     "docs": "https://scikit-learn.org/stable/user_guide.html",
+     "mcq": [
+      {
+       "q": "What is overfitting?",
+       "correct": "Fitting noise in training data so new data performs poorly",
+       "wrong": [
+        "Using too little data to train",
+        "Training too fast",
+        "A model with no parameters"
+       ]
+      },
+      {
+       "q": "Which metric suits imbalanced classes better than accuracy?",
+       "correct": "F1 score or PR-AUC",
+       "wrong": [
+        "Plain accuracy",
+        "Mean of the labels",
+        "R-squared"
+       ]
+      },
+      {
+       "q": "What does regularization do?",
+       "correct": "Penalizes model complexity to reduce overfitting",
+       "wrong": [
+        "Increases the learning rate",
+        "Removes the test set",
+        "Shuffles labels"
+       ]
+      },
+      {
+       "q": "Why use cross-validation?",
+       "correct": "To estimate performance more reliably across splits",
+       "wrong": [
+        "To train faster",
+        "To remove outliers",
+        "To tune the GPU"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Explain the bias-variance trade-off.",
+       "a": "High bias underfits, high variance overfits; you balance model complexity to minimize total error on unseen data."
+      },
+      {
+       "q": "Precision vs recall?",
+       "a": "Precision is the share of predicted positives that are correct; recall is the share of actual positives found."
+      },
+      {
+       "q": "Random forest vs gradient boosting?",
+       "a": "Forests average many independent deep trees to cut variance; boosting builds trees sequentially to fix earlier errors and cut bias."
+      },
+      {
+       "q": "How do you handle imbalanced data?",
+       "a": "Resample, class weights, better metrics (PR-AUC, F1), and threshold tuning."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Supervised learning: linear & logistic regression",
+       "days": 1,
+       "topics": "Loss functions, gradient descent, classification metrics"
+      },
+      {
+       "name": "Decision trees, Random Forest & XGBoost",
+       "days": 1,
+       "topics": "Splits, bagging, boosting"
+      },
+      {
+       "name": "KNN, SVM & Naive Bayes",
+       "days": 1,
+       "topics": "Distance, margins, probabilistic classifiers"
+      },
+      {
+       "name": "Unsupervised learning: K-Means & PCA",
+       "days": 1,
+       "topics": "Clustering, choosing k, dimensionality reduction"
+      },
+      {
+       "name": "Model evaluation, overfitting & underfitting",
+       "days": 1,
+       "topics": "Train/test split, cross-validation, regularization, bias-variance"
+      },
+      {
+       "name": "Feature engineering & scikit-learn pipelines",
+       "days": 1,
+       "topics": "ColumnTransformer, pipelines, hyperparameter search"
+      }
+     ]
+    },
+    {
+     "slug": "dl",
+     "name": "Deep learning",
+     "primary": "Krish Naik",
+     "backup": "Aladdin Persson",
+     "extra": "",
+     "docs": "https://pytorch.org/tutorials/",
+     "mcq": [
+      {
+       "q": "What does backpropagation compute?",
+       "correct": "Gradients of the loss for each weight",
+       "wrong": [
+        "The final predictions only",
+        "The dataset split",
+        "Random noise"
+       ]
+      },
+      {
+       "q": "Dropout is used to...",
+       "correct": "Reduce overfitting",
+       "wrong": [
+        "Speed up the GPU",
+        "Increase batch size",
+        "Normalize labels"
+       ]
+      },
+      {
+       "q": "Which architecture suits images?",
+       "correct": "CNN",
+       "wrong": [
+        "Linear regression",
+        "K-means",
+        "Naive Bayes"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "What is the vanishing gradient problem?",
+       "a": "Gradients shrink through many layers so early layers learn slowly; fixes include ReLU, residual connections and normalization."
+      },
+      {
+       "q": "What does batch normalization do?",
+       "a": "It normalizes layer inputs per batch, stabilizing and speeding up training."
+      },
+      {
+       "q": "CNN vs RNN?",
+       "a": "CNNs exploit spatial locality in grids like images; RNNs process sequences step by step with a hidden state."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Neural networks: forward & backward propagation, activations, loss & optimizers",
+       "days": 1,
+       "topics": "Layers, ReLU / sigmoid / softmax, loss functions, SGD and Adam"
+      },
+      {
+       "name": "CNN fundamentals",
+       "days": 1,
+       "topics": "Convolution, pooling, image classification"
+      },
+      {
+       "name": "Transfer learning",
+       "days": 1,
+       "topics": "Pretrained models, fine-tuning, feature extraction"
+      },
+      {
+       "name": "PyTorch fundamentals",
+       "days": 1,
+       "topics": "Tensors, autograd, training loop, DataLoader"
+      }
+     ]
+    },
+    {
+     "slug": "nlp",
+     "name": "NLP",
+     "primary": "Krish Naik",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://huggingface.co/learn/nlp-course",
+     "mcq": [
+      {
+       "q": "What does TF-IDF weight highly?",
+       "correct": "Words frequent in a document but rare across documents",
+       "wrong": [
+        "The most common stop words",
+        "Punctuation",
+        "Longest words"
+       ]
+      },
+      {
+       "q": "What do word embeddings capture?",
+       "correct": "Semantic similarity as vectors",
+       "wrong": [
+        "Exact spelling",
+        "File size",
+        "Grammar rules only"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "word2vec vs BERT embeddings?",
+       "a": "word2vec gives one fixed vector per word; BERT gives contextual vectors that change with the sentence."
+      },
+      {
+       "q": "How do you deal with out-of-vocabulary words?",
+       "a": "Subword tokenization (BPE, WordPiece) splits unknown words into known pieces."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Text preprocessing, TF-IDF & embeddings",
+       "days": 1,
+       "topics": ""
+      },
+      {
+       "name": "Text classification project",
+       "days": 1,
+       "topics": ""
+      },
+      {
+       "name": "From RNNs to attention & BERT",
+       "days": 1,
+       "topics": ""
+      }
+     ]
+    },
+    {
+     "slug": "p4pj",
+     "name": "Phase project: churn prediction API",
+     "primary": "Krish Naik",
+     "backup": "CampusX (Hindi)",
+     "extra": "",
+     "docs": "",
+     "mcq": [],
+     "iv": [
+      {
+       "q": "How did you evaluate the churn model and pick a threshold?",
+       "a": "Explain the metric choice, cross-validation, the precision/recall trade-off and business cost."
+      },
+      {
+       "q": "How did you serve the model?",
+       "a": "Saved pipeline, FastAPI endpoint with Pydantic schema, input validation and versioning."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Customer churn model with evaluation & FastAPI endpoint",
+       "days": 3,
+       "topics": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "p5",
+   "name": "Generative AI & LLM engineering",
+   "outcome": "LLM assistant, tool-enabled chatbot",
+   "project": "Build an AI personal assistant with chat history, streaming responses and structured output.",
+   "goal": "",
+   "res": [
+    [
+     "Complete Generative AI Course (LangChain + Hugging Face), Krish Naik",
+     "Krish Naik",
+     "Complete Generative AI Course LangChain Hugging Face"
+    ],
+    [
+     "AI Engineering Full Course for Beginners (published Aug 2026): LLMs, prompt engineering, LangChain, RAG, agents, Hugging Face",
+     "freeCodeCamp",
+     "AI Engineering Full Course for Beginners"
+    ]
+   ],
+   "skills": [
+    {
+     "slug": "llm",
+     "name": "LLM fundamentals",
+     "primary": "Krish Naik",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "",
+     "mcq": [
+      {
+       "q": "What is a token?",
+       "correct": "A chunk of text the model reads and writes",
+       "wrong": [
+        "A password",
+        "A GPU core",
+        "A database row"
+       ]
+      },
+      {
+       "q": "Higher temperature generally means...",
+       "correct": "More random output",
+       "wrong": [
+        "Faster output",
+        "Shorter output",
+        "More accurate output"
+       ]
+      },
+      {
+       "q": "What is the context window?",
+       "correct": "The maximum tokens the model can consider at once",
+       "wrong": [
+        "The browser window",
+        "The training set size",
+        "The GPU memory only"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Why do LLMs hallucinate?",
+       "a": "They predict likely text, not verified facts, so they can produce fluent but false statements when knowledge is missing."
+      },
+      {
+       "q": "How would you pick a model for a feature?",
+       "a": "Compare quality on your own eval set, latency, cost, context length and data-privacy needs."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "What LLMs are: tokens, tokenization & context windows",
+       "days": 1,
+       "topics": "Pretraining, tokens, context window limits"
+      },
+      {
+       "name": "Sampling: temperature, embeddings & hallucinations",
+       "days": 1,
+       "topics": "Temperature, top-p, embeddings, why hallucinations happen"
+      },
+      {
+       "name": "Choosing and comparing models",
+       "days": 1,
+       "topics": "Capability, cost, latency, privacy, open vs closed models"
+      }
+     ]
+    },
+    {
+     "slug": "trf",
+     "name": "Transformers",
+     "primary": "3Blue1Brown",
+     "backup": "Hugging Face",
+     "extra": "",
+     "docs": "https://huggingface.co/learn",
+     "mcq": [
+      {
+       "q": "What does self-attention let a token do?",
+       "correct": "Weigh every other token when building its representation",
+       "wrong": [
+        "Skip training",
+        "Store images",
+        "Compress files"
+       ]
+      },
+      {
+       "q": "Why add positional encodings?",
+       "correct": "Attention alone has no notion of order",
+       "wrong": [
+        "To save memory",
+        "To add noise",
+        "To normalize labels"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Explain attention in simple terms.",
+       "a": "Each token compares itself to all others, gets weights, and blends their information into a context-aware representation."
+      },
+      {
+       "q": "Encoder vs decoder models?",
+       "a": "Encoders (BERT) read the whole input for understanding; decoders (GPT) generate text left to right."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Transformer architecture & the attention mechanism",
+       "days": 1,
+       "topics": "Self-attention, multi-head attention, positional encoding, encoder vs decoder"
+      },
+      {
+       "name": "Hugging Face pipelines & tokenizers",
+       "days": 1,
+       "topics": "pipeline(), AutoModel, AutoTokenizer"
+      }
+     ]
+    },
+    {
+     "slug": "pe",
+     "name": "Prompt engineering",
+     "primary": "OpenAI Developers",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://platform.openai.com/docs/guides/prompt-engineering",
+     "mcq": [
+      {
+       "q": "What is few-shot prompting?",
+       "correct": "Including examples in the prompt",
+       "wrong": [
+        "Training with few GPUs",
+        "Using fewer tokens only",
+        "Shortening the model"
+       ]
+      },
+      {
+       "q": "What belongs in a system prompt?",
+       "correct": "Role, rules and output format for the assistant",
+       "wrong": [
+        "The user question only",
+        "The API key",
+        "The training data"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you reduce hallucinations through prompting?",
+       "a": "Ground answers in provided context, allow \"I don't know\", demand citations and use structured output."
+      },
+      {
+       "q": "What is prompt injection?",
+       "a": "Untrusted text that tries to override your instructions; defend with separation, validation and least-privilege tools."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "System, user & role-based prompts",
+       "days": 1,
+       "topics": "Roles, instructions, tone and constraints"
+      },
+      {
+       "name": "Few-shot prompting, prompt templates, structured output & JSON",
+       "days": 1,
+       "topics": "Examples, templates, JSON mode, schemas"
+      },
+      {
+       "name": "Prompt-injection awareness & prompt evaluation",
+       "days": 1,
+       "topics": "Injection types, defenses, comparing prompt versions"
+      }
+     ]
+    },
+    {
+     "slug": "api",
+     "name": "LLM APIs & tool calling",
+     "primary": "OpenAI Developers",
+     "backup": "Google Developers",
+     "extra": "",
+     "docs": "https://platform.openai.com/docs",
+     "mcq": [
+      {
+       "q": "What does streaming give you?",
+       "correct": "Tokens as they are generated, for a faster-feeling UI",
+       "wrong": [
+        "A cheaper model",
+        "A larger context window",
+        "Offline mode"
+       ]
+      },
+      {
+       "q": "In function calling, who runs the function?",
+       "correct": "Your code; the model only returns the call to make",
+       "wrong": [
+        "The model on its servers",
+        "The browser only",
+        "Nobody"
+       ]
+      },
+      {
+       "q": "Why use structured outputs?",
+       "correct": "Guaranteed parseable JSON that matches a schema",
+       "wrong": [
+        "Longer replies",
+        "Cheaper tokens",
+        "Lower latency always"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Walk through a tool-calling flow.",
+       "a": "Send messages plus tool schemas; the model returns a tool call; you run it; send the result back; the model writes the final answer."
+      },
+      {
+       "q": "How do you handle rate limits and cost?",
+       "a": "Retry with exponential backoff, cache, batch, trim context and set max tokens and budgets."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Master one provider: OpenAI API & conversation history",
+       "days": 1,
+       "topics": "Chat completions, messages, context management"
+      },
+      {
+       "name": "Streaming responses, error handling & retries",
+       "days": 1,
+       "topics": "SSE streaming, backoff, timeouts"
+      },
+      {
+       "name": "Function calling: tool definitions, schemas, executing tools & validating output",
+       "days": 1,
+       "topics": "Tool schemas, tool selection, handling tool results, validating model output"
+      },
+      {
+       "name": "Other providers: Anthropic Claude, Gemini, Groq & Ollama, plus token and cost management",
+       "days": 1,
+       "topics": "Switching providers, local models with Ollama, token counting, budgets"
+      }
+     ]
+    },
+    {
+     "slug": "hf",
+     "name": "Hugging Face & fine-tuning",
+     "primary": "Hugging Face",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://huggingface.co/docs",
+     "mcq": [
+      {
+       "q": "What is LoRA?",
+       "correct": "Parameter-efficient fine-tuning with small low-rank adapters",
+       "wrong": [
+        "A model hosting service",
+        "A tokenizer",
+        "A vector database"
+       ]
+      },
+      {
+       "q": "What does quantization do?",
+       "correct": "Stores weights at lower precision to shrink and speed up the model",
+       "wrong": [
+        "Adds more layers",
+        "Removes the tokenizer",
+        "Encrypts weights"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Full fine-tuning vs LoRA?",
+       "a": "Full tuning updates all weights (costly); LoRA trains small adapters, cutting memory and cost with similar quality for many tasks."
+      },
+      {
+       "q": "When fine-tune vs use RAG?",
+       "a": "Fine-tune to change behavior or style; use RAG to inject changing or private knowledge."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "The Hub, models & datasets",
+       "days": 1,
+       "topics": ""
+      },
+      {
+       "name": "Fine-tuning basics with LoRA",
+       "days": 1,
+       "topics": ""
+      },
+      {
+       "name": "Quantization & local inference",
+       "days": 1,
+       "topics": ""
+      }
+     ]
+    },
+    {
+     "slug": "lc",
+     "name": "LangChain basics",
+     "primary": "Krish Naik",
+     "backup": "LangChain Academy",
+     "extra": "",
+     "docs": "https://python.langchain.com/docs/introduction/",
+     "mcq": [
+      {
+       "q": "What does the | operator do in LCEL?",
+       "correct": "Pipes the output of one runnable into the next",
+       "wrong": [
+        "Bitwise OR on strings",
+        "Starts a thread",
+        "Imports modules"
+       ]
+      },
+      {
+       "q": "Why keep chat history?",
+       "correct": "So the model sees earlier turns of the conversation",
+       "wrong": [
+        "To train the model",
+        "To reduce tokens",
+        "To log errors"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "When would you not use LangChain?",
+       "a": "For very simple calls where the provider SDK is enough, or when you need full control and fewer dependencies."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Models, prompts & LCEL chains",
+       "days": 1,
+       "topics": ""
+      },
+      {
+       "name": "Memory & chat history",
+       "days": 1,
+       "topics": ""
+      }
+     ]
+    },
+    {
+     "slug": "p5pj",
+     "name": "Phase project: AI personal assistant",
+     "primary": "Krish Naik",
+     "backup": "OpenAI Developers",
+     "extra": "",
+     "docs": "",
+     "mcq": [],
+     "iv": [
+      {
+       "q": "How do you stream tokens to the UI?",
+       "a": "Server-sent events or chunked responses from the API, appended incrementally on the client."
+      },
+      {
+       "q": "How do you control cost and latency?",
+       "a": "Context trimming, caching, smaller models for simple tasks, and max token limits."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "AI assistant: history, streaming & structured output",
+       "days": 3,
+       "topics": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "p6",
+   "name": "RAG engineering",
+   "outcome": "Enterprise PDF Q&A assistant",
+   "project": "Enterprise PDF question-answering system with document citations, source retrieval and evaluation.",
+   "goal": "",
+   "res": [
+    [
+     "Complete RAG playlist, Krish Naik (8 videos, about 4h 10m)",
+     "Krish Naik",
+     "Complete RAG playlist LangChain"
+    ]
+   ],
+   "skills": [
+    {
+     "slug": "rag",
+     "name": "RAG fundamentals",
+     "primary": "Krish Naik",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "",
+     "mcq": [
+      {
+       "q": "What problem does RAG mainly address?",
+       "correct": "Grounding answers in external, current or private data",
+       "wrong": [
+        "Making models smaller",
+        "Training from scratch",
+        "Removing tokens"
+       ]
+      },
+      {
+       "q": "What is the trade-off in chunk size?",
+       "correct": "Small chunks are precise but lose context; large chunks keep context but dilute relevance",
+       "wrong": [
+        "There is none",
+        "Bigger is always better",
+        "Smaller is always better"
+       ]
+      },
+      {
+       "q": "Which similarity measure is common for embeddings?",
+       "correct": "Cosine similarity",
+       "wrong": [
+        "Edit distance only",
+        "Hamming weight only",
+        "Alphabetical order"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "RAG vs fine-tuning?",
+       "a": "RAG adds knowledge at query time and is easy to update and cite; fine-tuning changes model behavior and is poor for fast-changing facts."
+      },
+      {
+       "q": "What chunking strategies do you know?",
+       "a": "Fixed size with overlap, recursive by structure, semantic chunking and document-aware splitting (headings, tables)."
+      },
+      {
+       "q": "How do you show citations?",
+       "a": "Keep source metadata with each chunk, return the chunks used, and have the model reference them by id."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Why RAG & the end-to-end pipeline",
+       "days": 1,
+       "topics": "Ingestion, chunking, embeddings, storage, retrieval, generation"
+      },
+      {
+       "name": "Document ingestion (PDF, DOCX, text), chunking & embeddings",
+       "days": 1,
+       "topics": "Parsers, chunk size and overlap, embedding models"
+      },
+      {
+       "name": "Similarity search, metadata filtering, context injection & grounded answers with citations",
+       "days": 1,
+       "topics": "Retrieval, prompt context, citations, grounding"
+      }
+     ]
+    },
+    {
+     "slug": "lcr",
+     "name": "LangChain for RAG",
+     "primary": "LangChain official",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://python.langchain.com/docs/tutorials/rag/",
+     "mcq": [
+      {
+       "q": "What does a retriever return?",
+       "correct": "Relevant documents for a query",
+       "wrong": [
+        "A trained model",
+        "An SQL schema",
+        "A final answer only"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How would you add conversation memory to RAG?",
+       "a": "Rewrite the follow-up into a standalone question using chat history, then retrieve with it."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Document loaders, splitters & retrievers",
+       "days": 1,
+       "topics": ""
+      },
+      {
+       "name": "RAG chains with LCEL",
+       "days": 1,
+       "topics": ""
+      }
+     ]
+    },
+    {
+     "slug": "li",
+     "name": "LlamaIndex",
+     "primary": "LlamaIndex official",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://docs.llamaindex.ai/",
+     "mcq": [
+      {
+       "q": "What is a query engine?",
+       "correct": "An interface that retrieves and synthesizes answers over an index",
+       "wrong": [
+        "A SQL optimizer",
+        "A web server",
+        "A GPU scheduler"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "LangChain vs LlamaIndex?",
+       "a": "LlamaIndex focuses on data indexing and retrieval; LangChain is broader orchestration. They are often combined."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Indexes & query engines",
+       "days": 1,
+       "topics": ""
+      },
+      {
+       "name": "Data connectors & agents",
+       "days": 1,
+       "topics": ""
+      }
+     ]
+    },
+    {
+     "slug": "vdb",
+     "name": "Vector databases",
+     "primary": "Chroma official",
+     "backup": "Qdrant official",
+     "extra": "",
+     "docs": "https://docs.trychroma.com/",
+     "mcq": [
+      {
+       "q": "What does HNSW provide?",
+       "correct": "Fast approximate nearest-neighbor search",
+       "wrong": [
+        "Exact SQL joins",
+        "Image compression",
+        "Password hashing"
+       ]
+      },
+      {
+       "q": "Why store metadata with vectors?",
+       "correct": "To filter results (source, date, tenant) and cite them",
+       "wrong": [
+        "To shrink vectors",
+        "To train faster",
+        "To avoid embeddings"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Explain hybrid search.",
+       "a": "Combine keyword search (BM25) and vector search, then merge the rankings, to catch both exact terms and semantic matches."
+      },
+      {
+       "q": "How do you choose a vector DB?",
+       "a": "Scale, filtering needs, hosting model, latency, cost and ecosystem support."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "ChromaDB: collections & queries",
+       "days": 1,
+       "topics": "Collections, add and query, persistence"
+      },
+      {
+       "name": "Qdrant: payloads, filters & scaling",
+       "days": 1,
+       "topics": "Payload filtering, collections, scaling options"
+      },
+      {
+       "name": "pgvector & hybrid search",
+       "days": 1,
+       "topics": "Vector search inside PostgreSQL, BM25 plus vectors"
+      }
+     ]
+    },
+    {
+     "slug": "adv",
+     "name": "Advanced retrieval & evaluation",
+     "primary": "Krish Naik",
+     "backup": "LangChain official",
+     "extra": "",
+     "docs": "",
+     "mcq": [
+      {
+       "q": "What does a reranker do?",
+       "correct": "Reorders retrieved candidates by relevance to the query",
+       "wrong": [
+        "Creates embeddings",
+        "Deletes duplicates only",
+        "Generates the answer"
+       ]
+      },
+      {
+       "q": "What does faithfulness measure?",
+       "correct": "Whether the answer is supported by retrieved context",
+       "wrong": [
+        "The response speed",
+        "The embedding size",
+        "The token count"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you evaluate a RAG system?",
+       "a": "Measure retrieval (recall, precision) and generation (faithfulness, answer relevance) on a labeled question set."
+      },
+      {
+       "q": "How do you cut RAG latency?",
+       "a": "Cache, smaller embedding models, tighter top-k, parallel retrieval and streaming."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Reranking, query rewriting & context compression",
+       "days": 1,
+       "topics": "Cross-encoders, multi-query, compressing retrieved context"
+      },
+      {
+       "name": "Retrieval evaluation & RAG security",
+       "days": 1,
+       "topics": "Recall and precision, RAGAS, data leakage and injection through documents"
+      }
+     ]
+    },
+    {
+     "slug": "p6pj",
+     "name": "Phase project: enterprise PDF Q&A",
+     "primary": "Krish Naik",
+     "backup": "LangChain official",
+     "extra": "",
+     "docs": "",
+     "mcq": [],
+     "iv": [
+      {
+       "q": "How does your system cite sources?",
+       "a": "Chunk metadata (file, page), returned with the answer and highlighted in the UI."
+      },
+      {
+       "q": "How did you evaluate it and what did you improve?",
+       "a": "Describe your test questions, the metric before and after, and the change that helped."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "PDF Q&A with citations & evaluation",
+       "days": 3,
+       "topics": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "p7",
+   "name": "Agentic AI & multi-agent systems",
+   "outcome": "Stateful agent, multi-agent research assistant",
+   "project": "Four-agent research assistant with researcher, analyst, writer and reviewer agents, shared state, tools and human approval.",
+   "goal": "",
+   "res": [
+    [
+     "Complete Agentic AI Course, Krish Naik (11+ hours: LangChain, LangGraph, RAG, Vectorless RAG, Deep Agents, Guardrails, LLM Evaluation, LLM Gateways)",
+     "Krish Naik",
+     "Complete Agentic AI Course"
+    ],
+    [
+     "Agentic AI Engineer structured roadmap (Python, LangChain, LangGraph, RAG, MCP, memory, safety, evaluation, production), Krish Naik",
+     "Krish Naik",
+     "Agentic AI Engineer roadmap"
+    ]
+   ],
+   "skills": [
+    {
+     "slug": "agf",
+     "name": "Agentic AI fundamentals",
+     "primary": "Krish Naik",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "",
+     "mcq": [
+      {
+       "q": "What is the ReAct pattern?",
+       "correct": "Reason, act with a tool, observe, repeat",
+       "wrong": [
+        "Render, animate, compile, test",
+        "Read, archive, clean, transfer",
+        "Retrieve, anonymize, cache, track"
+       ]
+      },
+      {
+       "q": "How does an agent differ from a fixed chain?",
+       "correct": "The LLM decides the next step dynamically",
+       "wrong": [
+        "It never uses tools",
+        "It has no prompt",
+        "It cannot loop"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "What is an AI agent?",
+       "a": "A system where an LLM chooses actions, uses tools, observes results and loops until a goal is met."
+      },
+      {
+       "q": "What are common agent failure modes?",
+       "a": "Infinite loops, wrong tool choice, hallucinated arguments, context overflow and unsafe actions; mitigate with limits, validation and approvals."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "The LLM as the brain: model selection, context & reasoning",
+       "days": 1,
+       "topics": "GPT, Claude, Gemini and open-source LLMs; reasoning ability"
+      },
+      {
+       "name": "Planning & reasoning: ReAct, Plan-and-Execute & Reflection",
+       "days": 1,
+       "topics": "ReAct loop, plan then execute, self-critique"
+      },
+      {
+       "name": "Task decomposition, decision-making, retry & recovery",
+       "days": 1,
+       "topics": "Breaking tasks down, choosing actions, handling failure"
+      }
+     ]
+    },
+    {
+     "slug": "lca",
+     "name": "LangChain agents",
+     "primary": "LangChain official",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://docs.langchain.com/",
+     "mcq": [
+      {
+       "q": "What is a tool in an agent framework?",
+       "correct": "A function the model can request to call",
+       "wrong": [
+        "A database index",
+        "A CSS utility",
+        "A prompt template"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you make tool calls reliable?",
+       "a": "Clear descriptions, strict schemas, validation, retries and small focused tools."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "LangChain agents, tools & structured output",
+       "days": 1,
+       "topics": "Create an agent, define tools, structured responses"
+      }
+     ]
+    },
+    {
+     "slug": "lg",
+     "name": "LangGraph",
+     "primary": "LangChain official",
+     "backup": "LangChain Academy",
+     "extra": "",
+     "docs": "https://langchain-ai.github.io/langgraph/",
+     "mcq": [
+      {
+       "q": "What is state in LangGraph?",
+       "correct": "A typed object passed between nodes",
+       "wrong": [
+        "A database table",
+        "A CSS class",
+        "A Docker image"
+       ]
+      },
+      {
+       "q": "What does a checkpointer enable?",
+       "correct": "Saving and resuming a run, and memory across turns",
+       "wrong": [
+        "Faster tokens",
+        "Image upload",
+        "Static typing"
+       ]
+      },
+      {
+       "q": "What do conditional edges do?",
+       "correct": "Route to the next node based on state",
+       "wrong": [
+        "Delete nodes",
+        "Style the graph",
+        "Cache embeddings"
+       ]
+      },
+      {
+       "q": "Which feature pauses a run for human approval?",
+       "correct": "interrupt",
+       "wrong": [
+        "retry",
+        "stream",
+        "compile"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "LangGraph vs a plain LangChain agent?",
+       "a": "LangGraph gives explicit control over state, branching, loops and persistence, which suits long-running, multi-step workflows."
+      },
+      {
+       "q": "How do you add human approval to an agent?",
+       "a": "Use an interrupt before the sensitive node, persist state with a checkpointer, then resume with the human's decision."
+      },
+      {
+       "q": "Supervisor vs swarm multi-agent patterns?",
+       "a": "A supervisor routes work to specialists centrally; a swarm lets agents hand off to each other directly."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Graphs, state & nodes",
+       "days": 1,
+       "topics": "StateGraph, typed state, nodes"
+      },
+      {
+       "name": "Edges & conditional routing",
+       "days": 1,
+       "topics": "Conditional edges, loops, termination"
+      },
+      {
+       "name": "Persistence & checkpointing",
+       "days": 1,
+       "topics": "Checkpointers, thread ids, resuming runs"
+      },
+      {
+       "name": "Human-in-the-loop: approval, review & interrupts",
+       "days": 1,
+       "topics": "Approval workflows, sensitive-action confirmation, resumable execution"
+      },
+      {
+       "name": "Streaming & subgraphs",
+       "days": 1,
+       "topics": "Streaming modes, subgraphs, testing graphs"
+      },
+      {
+       "name": "Deep Agents & vectorless RAG (Krish Naik course chapters)",
+       "days": 1,
+       "topics": "Deep agents, vectorless RAG, LLM gateways overview"
+      }
+     ]
+    },
+    {
+     "slug": "mem",
+     "name": "Agent memory",
+     "primary": "LangGraph official",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://langchain-ai.github.io/langgraph/concepts/memory/",
+     "mcq": [
+      {
+       "q": "Which memory holds the current task context?",
+       "correct": "Working memory",
+       "wrong": [
+        "Episodic memory",
+        "Long-term memory",
+        "Disk cache only"
+       ]
+      },
+      {
+       "q": "Episodic memory stores...",
+       "correct": "Past interactions and events",
+       "wrong": [
+        "Model weights",
+        "Static documents only",
+        "System prompts only"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How would you add long-term memory to an agent?",
+       "a": "Persist useful facts (like user preferences) in a database or vector store, retrieve them at the start of a run and update them afterward."
+      },
+      {
+       "q": "Where do LangGraph checkpoints fit?",
+       "a": "They store the graph state per thread so runs can resume and conversations keep working memory."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Working & episodic memory",
+       "days": 1,
+       "topics": "Current task context vs past interactions and events"
+      },
+      {
+       "name": "Long-term memory with Redis, PostgreSQL, vector DBs & checkpointing",
+       "days": 1,
+       "topics": "Persisting useful information such as user preferences"
+      }
+     ]
+    },
+    {
+     "slug": "maf",
+     "name": "Multi-agent system patterns",
+     "primary": "LangGraph official",
+     "backup": "CrewAI official",
+     "extra": "",
+     "docs": "https://langchain-ai.github.io/langgraph/concepts/multi_agent/",
+     "mcq": [
+      {
+       "q": "What does the supervisor pattern do?",
+       "correct": "A central agent routes work to specialist agents",
+       "wrong": [
+        "Every agent votes on every step",
+        "All agents run without control",
+        "One agent does all tasks"
+       ]
+      },
+      {
+       "q": "When are parallel agents useful?",
+       "correct": "When subtasks are independent and can run at the same time",
+       "wrong": [
+        "When tasks depend on each other strictly",
+        "Never",
+        "Only for single prompts"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you resolve conflicts between agents?",
+       "a": "Use a reviewer or supervisor agent, explicit tie-break rules, a shared state with versioning and a human escalation path."
+      },
+      {
+       "q": "Router vs supervisor?",
+       "a": "A router picks one branch once; a supervisor keeps coordinating, can call several agents and decides when work is done."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Supervisor, router & hierarchical patterns",
+       "days": 1,
+       "topics": "Central coordinator, routing to specialists, layers of agents"
+      },
+      {
+       "name": "Sequential & parallel agents, delegation",
+       "days": 1,
+       "topics": "Pipelines, fan-out and fan-in, handing work off"
+      },
+      {
+       "name": "Shared state, conflict resolution & agent collaboration",
+       "days": 1,
+       "topics": "Common state schema, resolving disagreements, reviewer loops"
+      }
+     ]
+    },
+    {
+     "slug": "crew",
+     "name": "CrewAI",
+     "primary": "CrewAI official",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://docs.crewai.com/",
+     "mcq": [
+      {
+       "q": "What is a crew in CrewAI?",
+       "correct": "A group of agents working on tasks together",
+       "wrong": [
+        "A database cluster",
+        "A deployment tool",
+        "A tokenizer"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "When would you pick CrewAI over LangGraph?",
+       "a": "For fast role-based prototypes; choose LangGraph when you need fine-grained control and persistence."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Agents, tasks & crews",
+       "days": 1,
+       "topics": "Roles, goals, tasks, sequential and hierarchical processes"
+      },
+      {
+       "name": "Tools, flows & collaboration",
+       "days": 1,
+       "topics": "Custom tools, flows, delegation between agents"
+      }
+     ]
+    },
+    {
+     "slug": "agno",
+     "name": "Agno",
+     "primary": "Agno official",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://docs.agno.com/",
+     "mcq": [
+      {
+       "q": "What does an Agno team do?",
+       "correct": "Coordinates several agents on a task",
+       "wrong": [
+        "Hosts static sites",
+        "Compresses prompts",
+        "Runs SQL"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you compare agent frameworks?",
+       "a": "Look at control, state handling, observability, community, and how easily you can test and deploy."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Agents, tools, teams & multimodal agents",
+       "days": 1,
+       "topics": "Agent development and multi-agent applications"
+      }
+     ]
+    },
+    {
+     "slug": "oasdk",
+     "name": "OpenAI Agents SDK",
+     "primary": "OpenAI Developers",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://openai.github.io/openai-agents-python/",
+     "mcq": [
+      {
+       "q": "What is a handoff?",
+       "correct": "One agent delegating the conversation to another agent",
+       "wrong": [
+        "A database backup",
+        "A git merge",
+        "A CSS import"
+       ]
+      },
+      {
+       "q": "What do guardrails do?",
+       "correct": "Validate inputs or outputs of an agent",
+       "wrong": [
+        "Speed up tokens",
+        "Train the model",
+        "Create embeddings"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do handoffs differ from tools?",
+       "a": "A tool returns a result to the same agent; a handoff transfers control of the conversation to another agent."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Agents, tools & the runner",
+       "days": 1,
+       "topics": "Agent definition, function tools, running agents"
+      },
+      {
+       "name": "Handoffs, guardrails & tracing",
+       "days": 1,
+       "topics": "Handoffs, input and output guardrails, tracing and sessions"
+      }
+     ]
+    },
+    {
+     "slug": "adk",
+     "name": "Google ADK",
+     "primary": "Google Developers",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://google.github.io/adk-docs/",
+     "mcq": [
+      {
+       "q": "What is ADK?",
+       "correct": "Google's Agent Development Kit for building agents",
+       "wrong": [
+        "A CSS framework",
+        "A database",
+        "A browser"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How does ADK handle multi-agent composition?",
+       "a": "Agents can be arranged as sub-agents or workflow agents (sequential, parallel, loop) under a coordinator."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Google ADK, plus exploring Smolagents & LlamaIndex Workflows",
+       "days": 1,
+       "topics": "Agent Development Kit basics; compare with other frameworks"
+      }
+     ]
+    },
+    {
+     "slug": "mcp",
+     "name": "Tools, MCP & A2A",
+     "primary": "Krish Naik",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://modelcontextprotocol.io/docs/getting-started/intro",
+     "mcq": [
+      {
+       "q": "What does MCP standardize?",
+       "correct": "How AI apps connect to tools and data sources",
+       "wrong": [
+        "Image formats",
+        "Database schemas",
+        "CSS naming"
+       ]
+      },
+      {
+       "q": "What can an MCP server expose?",
+       "correct": "Tools, resources and prompts",
+       "wrong": [
+        "Only CSS files",
+        "Only images",
+        "Only environment variables"
+       ]
+      },
+      {
+       "q": "How is A2A different from MCP?",
+       "correct": "A2A connects agents to agents; MCP connects agents to tools and data",
+       "wrong": [
+        "They are identical",
+        "A2A is a database",
+        "MCP is for images"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "MCP vs plain function calling?",
+       "a": "Function calling is per-app tool schemas; MCP is a shared protocol so any compliant client can use any compliant server."
+      },
+      {
+       "q": "What security concerns come with MCP?",
+       "a": "Tool poisoning, over-broad permissions, untrusted servers and prompt injection through tool outputs; use least privilege and approvals."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Function calling, custom tools & external API integrations",
+       "days": 1,
+       "topics": "Custom tools, calling REST APIs from agents"
+      },
+      {
+       "name": "MCP: architecture, building & using servers",
+       "days": 1,
+       "topics": "Hosts, clients, servers; tools, resources, prompts"
+      },
+      {
+       "name": "A2A: agent-to-agent communication",
+       "days": 1,
+       "topics": "How A2A differs from MCP, agent cards, tasks"
+      },
+      {
+       "name": "Code execution sandbox",
+       "days": 1,
+       "topics": "Running generated code safely, isolation and limits"
+      }
+     ]
+    },
+    {
+     "slug": "p7pj",
+     "name": "Phase project: four-agent research assistant",
+     "primary": "Krish Naik",
+     "backup": "LangChain Academy",
+     "extra": "",
+     "docs": "",
+     "mcq": [],
+     "iv": [
+      {
+       "q": "Explain your multi-agent architecture and why four agents.",
+       "a": "Roles, shared state, routing, where the human approves and what each agent's tools are."
+      },
+      {
+       "q": "How do agents share state and avoid loops?",
+       "a": "A typed shared state, step limits, clear termination conditions and reviewer feedback caps."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Researcher, analyst, writer & reviewer agents with human approval",
+       "days": 5,
+       "topics": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "p8",
+   "name": "AI evaluation, guardrails & observability",
+   "outcome": "Reliable agent workflow",
+   "project": "Add tracing, automated evaluation, input validation, prompt-injection defenses and human approval to your agent.",
+   "goal": "",
+   "res": [
+    [
+     "Complete AI Security Course, Krish Naik (guardrails, evaluation, memory, AgentOps)",
+     "Krish Naik",
+     "Complete AI Security Course"
+    ]
+   ],
+   "skills": [
+    {
+     "slug": "eval",
+     "name": "LLM evaluation",
+     "primary": "Krish Naik",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "",
+     "mcq": [
+      {
+       "q": "Why keep an eval dataset?",
+       "correct": "To measure quality changes objectively across versions",
+       "wrong": [
+        "To train the model",
+        "To reduce tokens",
+        "To host the app"
+       ]
+      },
+      {
+       "q": "What is LLM-as-judge?",
+       "correct": "Using a model to grade outputs against criteria",
+       "wrong": [
+        "A courtroom simulation",
+        "A tokenizer",
+        "A compression method"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you test an LLM app before release?",
+       "a": "A versioned eval set, automated metrics and judge checks, regression runs in CI, and human spot checks."
+      },
+      {
+       "q": "What are the risks of LLM-as-judge?",
+       "a": "Bias toward verbose or its own style, inconsistency; mitigate with rubrics, calibration against human labels and pairwise comparison."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Evaluation metrics: accuracy, faithfulness, relevance & retrieval quality",
+       "days": 1,
+       "topics": "Datasets and metrics for answers and retrieval"
+      },
+      {
+       "name": "Agent metrics: task completion, tool success, latency & token usage; LLM-as-judge",
+       "days": 1,
+       "topics": "Agent-level scoring and model-assisted grading"
+      }
+     ]
+    },
+    {
+     "slug": "ls",
+     "name": "LangSmith",
+     "primary": "LangChain official",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://docs.smith.langchain.com/",
+     "mcq": [
+      {
+       "q": "What does tracing show?",
+       "correct": "Each step, input, output, latency and cost of a run",
+       "wrong": [
+        "Only the final answer",
+        "The git history",
+        "The CSS tree"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do traces help debugging an agent?",
+       "a": "You see exactly which tool or step failed, with its inputs and outputs, instead of guessing from the final answer."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Tracing, datasets & experiments",
+       "days": 1,
+       "topics": ""
+      }
+     ]
+    },
+    {
+     "slug": "lf",
+     "name": "Langfuse",
+     "primary": "Langfuse official",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://langfuse.com/docs",
+     "mcq": [
+      {
+       "q": "What is Langfuse?",
+       "correct": "An open-source LLM observability platform",
+       "wrong": [
+        "A CSS library",
+        "A vector database",
+        "A browser"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Self-hosted vs hosted observability?",
+       "a": "Self-hosting gives data control and privacy; hosted is quicker to set up and maintain."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Open-source tracing, prompts & scores",
+       "days": 1,
+       "topics": ""
+      }
+     ]
+    },
+    {
+     "slug": "gr",
+     "name": "Guardrails & prompt-injection defense",
+     "primary": "Guardrails AI",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://www.guardrailsai.com/docs",
+     "mcq": [
+      {
+       "q": "What is a direct prompt injection?",
+       "correct": "User text that tries to override the system instructions",
+       "wrong": [
+        "A SQL attack",
+        "A CSS bug",
+        "A network outage"
+       ]
+      },
+      {
+       "q": "A good defense for risky tool calls is...",
+       "correct": "Least privilege plus human approval",
+       "wrong": [
+        "Longer prompts only",
+        "Higher temperature",
+        "Disabling logging"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you defend an agent against prompt injection?",
+       "a": "Separate trusted and untrusted content, validate outputs, restrict tools, require approval for sensitive actions and monitor."
+      },
+      {
+       "q": "Input vs output guardrails?",
+       "a": "Input guardrails block unsafe or irrelevant requests; output guardrails validate or redact what the model returns."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Input & output validation, sensitive data handling",
+       "days": 1,
+       "topics": "Guardrails AI validators, PII redaction"
+      },
+      {
+       "name": "Prompt-injection protection, tool permissions & human approval",
+       "days": 1,
+       "topics": "Least privilege, approvals for sensitive actions"
+      }
+     ]
+    },
+    {
+     "slug": "otel",
+     "name": "OpenTelemetry",
+     "primary": "OpenTelemetry",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://opentelemetry.io/docs/",
+     "mcq": [
+      {
+       "q": "What are the three main signals in OpenTelemetry?",
+       "correct": "Traces, metrics and logs",
+       "wrong": [
+        "Images, audio, video",
+        "HTML, CSS, JS",
+        "Git, Docker, AWS"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Why use OpenTelemetry for an AI service?",
+       "a": "A vendor-neutral standard to trace requests across services and LLM calls, and export to any backend."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Traces, metrics & logs for AI services",
+       "days": 1,
+       "topics": ""
+      }
+     ]
+    },
+    {
+     "slug": "aisec",
+     "name": "AI security & AgentOps",
+     "primary": "Krish Naik",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "",
+     "mcq": [
+      {
+       "q": "What is AgentOps about?",
+       "correct": "Monitoring, evaluating and operating agents in production",
+       "wrong": [
+        "Writing CSS",
+        "Training GPUs",
+        "Managing git branches"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "What do you monitor in a production agent?",
+       "a": "Latency, cost per run, tool error rates, loop counts, guardrail triggers and user feedback."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Memory safety, AgentOps & monitoring",
+       "days": 1,
+       "topics": ""
+      }
+     ]
+    },
+    {
+     "slug": "p8pj",
+     "name": "Phase project: reliable agent workflow",
+     "primary": "Krish Naik",
+     "backup": "LangChain official",
+     "extra": "",
+     "docs": "",
+     "mcq": [],
+     "iv": [
+      {
+       "q": "What failures did tracing reveal in your agent?",
+       "a": "Name a specific bug found from traces and the fix."
+      },
+      {
+       "q": "How do you prove the agent is safe enough to ship?",
+       "a": "Eval pass rates, red-team prompts, guardrail coverage and approval gates."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Tracing, evals, validation & defenses added to your agent",
+       "days": 2,
+       "topics": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "p9",
+   "name": "Docker, AWS, Kubernetes & MLOps",
+   "outcome": "Deployed application, final portfolio",
+   "project": "Deploy your multi-agent application with Docker, AWS, CI/CD and application monitoring.",
+   "goal": "",
+   "res": [],
+   "skills": [
+    {
+     "slug": "linux",
+     "name": "Linux",
+     "primary": "KodeKloud",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "",
+     "mcq": [
+      {
+       "q": "What does chmod 755 file do?",
+       "correct": "Gives owner rwx and others r-x",
+       "wrong": [
+        "Deletes the file",
+        "Makes it hidden",
+        "Encrypts it"
+       ]
+      },
+      {
+       "q": "Which command shows running processes?",
+       "correct": "ps",
+       "wrong": [
+        "ls",
+        "cd",
+        "touch"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you debug a service that will not start?",
+       "a": "Check systemctl status, journalctl logs, ports with ss, permissions and environment variables."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Linux terminal, files, permissions & processes",
+       "days": 1,
+       "topics": "Shell, permissions, processes, networking, bash scripting"
+      }
+     ]
+    },
+    {
+     "slug": "docker",
+     "name": "Docker",
+     "primary": "TechWorld with Nana",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://docs.docker.com/get-started/",
+     "mcq": [
+      {
+       "q": "Image vs container?",
+       "correct": "An image is a template; a container is a running instance",
+       "wrong": [
+        "They are the same",
+        "A container is a file type",
+        "An image only runs on Linux"
+       ]
+      },
+      {
+       "q": "What does Docker Compose do?",
+       "correct": "Defines and runs multi-container apps from a YAML file",
+       "wrong": [
+        "Compiles code",
+        "Hosts DNS",
+        "Builds Kubernetes"
+       ]
+      },
+      {
+       "q": "Why use multi-stage builds?",
+       "correct": "Smaller final images without build tools",
+       "wrong": [
+        "Faster internet",
+        "More layers",
+        "Free hosting"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you make a Docker image smaller?",
+       "a": "Use slim base images, multi-stage builds, fewer layers, and a .dockerignore."
+      },
+      {
+       "q": "Volumes vs bind mounts?",
+       "a": "Volumes are managed by Docker and portable; bind mounts map a host path, handy for development."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Images, containers & Dockerfile",
+       "days": 1,
+       "topics": "Build and run images, layers, Dockerfile instructions"
+      },
+      {
+       "name": "Docker Compose, environment variables, networking & volumes",
+       "days": 1,
+       "topics": "Multi-container apps, env files, container networking, volumes"
+      },
+      {
+       "name": "Multi-stage builds & image optimization",
+       "days": 1,
+       "topics": "Smaller images, caching layers"
+      }
+     ]
+    },
+    {
+     "slug": "k8s",
+     "name": "Kubernetes",
+     "primary": "TechWorld with Nana",
+     "backup": "KodeKloud",
+     "extra": "",
+     "docs": "https://kubernetes.io/docs/tutorials/",
+     "mcq": [
+      {
+       "q": "What is the smallest deployable unit in Kubernetes?",
+       "correct": "Pod",
+       "wrong": [
+        "Node",
+        "Cluster",
+        "Image"
+       ]
+      },
+      {
+       "q": "What does a Deployment manage?",
+       "correct": "Replicas and rolling updates of pods",
+       "wrong": [
+        "DNS records",
+        "Git branches",
+        "Disk firmware"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Liveness vs readiness probes?",
+       "a": "Liveness restarts a stuck container; readiness removes a pod from traffic until it is ready."
+      },
+      {
+       "q": "How does Kubernetes scale an app?",
+       "a": "Change replicas manually or use the Horizontal Pod Autoscaler on CPU or custom metrics."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Pods, Deployments & Services",
+       "days": 1,
+       "topics": "Core objects and how they relate"
+      },
+      {
+       "name": "ConfigMaps & Secrets",
+       "days": 1,
+       "topics": "Externalized configuration and sensitive data"
+      },
+      {
+       "name": "Scaling & health checks",
+       "days": 1,
+       "topics": "Replicas, HPA, liveness and readiness probes"
+      }
+     ]
+    },
+    {
+     "slug": "aws",
+     "name": "AWS",
+     "primary": "AWS official",
+     "backup": "TechWorld with Nana",
+     "extra": "",
+     "docs": "https://docs.aws.amazon.com/",
+     "mcq": [
+      {
+       "q": "What is IAM for?",
+       "correct": "Controlling who can do what in AWS",
+       "wrong": [
+        "Storing files",
+        "Running containers",
+        "Sending email"
+       ]
+      },
+      {
+       "q": "Which service is object storage?",
+       "correct": "S3",
+       "wrong": [
+        "EC2",
+        "RDS",
+        "Lambda"
+       ]
+      },
+      {
+       "q": "Principle of least privilege means...",
+       "correct": "Grant only the permissions needed",
+       "wrong": [
+        "Give admin to everyone",
+        "Disable logging",
+        "Use one shared key"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "EC2 vs Lambda vs ECS?",
+       "a": "EC2 is virtual machines, Lambda runs event-driven functions without servers, ECS runs containers."
+      },
+      {
+       "q": "How do you secure an AWS deployment?",
+       "a": "Least-privilege IAM, private subnets, security groups, secrets in a manager, encryption and logging."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "IAM, EC2 & S3",
+       "days": 1,
+       "topics": "Users and roles, virtual machines, object storage"
+      },
+      {
+       "name": "RDS & Lambda fundamentals",
+       "days": 1,
+       "topics": "Managed databases, serverless functions"
+      },
+      {
+       "name": "CloudWatch & Bedrock fundamentals",
+       "days": 1,
+       "topics": "Logs, metrics and alarms, foundation models on AWS"
+      }
+     ]
+    },
+    {
+     "slug": "cicd",
+     "name": "CI/CD",
+     "primary": "TechWorld with Nana",
+     "backup": "freeCodeCamp",
+     "extra": "",
+     "docs": "https://docs.github.com/actions",
+     "mcq": [
+      {
+       "q": "What does CI do?",
+       "correct": "Automatically builds and tests every change",
+       "wrong": [
+        "Replaces code review",
+        "Hosts databases",
+        "Writes documentation"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "Describe a CI/CD pipeline for your project.",
+       "a": "On push: install, lint, test, build the image, push to a registry, deploy to staging, then promote on approval."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "GitHub Actions: build, automated tests & pipelines",
+       "days": 1,
+       "topics": "Workflows, jobs, caching, test automation"
+      },
+      {
+       "name": "Deployment pipelines & environment management",
+       "days": 1,
+       "topics": "Staging and production, secrets, rollbacks"
+      }
+     ]
+    },
+    {
+     "slug": "mlops",
+     "name": "MLOps",
+     "primary": "DataTalksClub",
+     "backup": "Krish Naik",
+     "extra": "",
+     "docs": "https://github.com/DataTalksClub/mlops-zoomcamp",
+     "mcq": [
+      {
+       "q": "What is data drift?",
+       "correct": "Production data changes from the training distribution",
+       "wrong": [
+        "A disk failing",
+        "A git conflict",
+        "A slow network"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "What is MLOps and why does it matter?",
+       "a": "Practices to version, deploy, monitor and retrain models reliably, so ML works in production, not just in notebooks."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "MLOps Zoomcamp: model deployment & pipelines",
+       "days": 1,
+       "topics": "Training pipelines, deployment, monitoring"
+      }
+     ]
+    },
+    {
+     "slug": "mlflow",
+     "name": "MLflow & LLMOps",
+     "primary": "MLflow official",
+     "backup": "DataTalksClub",
+     "extra": "",
+     "docs": "https://mlflow.org/docs/latest/",
+     "mcq": [
+      {
+       "q": "What does MLflow track?",
+       "correct": "Experiments, parameters, metrics and models",
+       "wrong": [
+        "Git commits",
+        "DNS records",
+        "CSS files"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you reproduce an ML experiment?",
+       "a": "Log code version, data version, parameters, metrics and environment, and register the model."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Experiment tracking, model versioning, prompt versioning & LLM evaluation pipelines",
+       "days": 1,
+       "topics": "MLflow tracking and registry, prompt versions, evaluation in CI"
+      }
+     ]
+    },
+    {
+     "slug": "prod",
+     "name": "Production engineering",
+     "primary": "TechWorld with Nana",
+     "backup": "KodeKloud",
+     "extra": "",
+     "docs": "",
+     "mcq": [
+      {
+       "q": "What is distributed tracing for?",
+       "correct": "Following one request across several services",
+       "wrong": [
+        "Compressing logs",
+        "Encrypting traffic",
+        "Scheduling cron jobs"
+       ]
+      },
+      {
+       "q": "Which practice most reduces LLM cost in production?",
+       "correct": "Caching, smaller models for simple tasks and trimmed context",
+       "wrong": [
+        "Longer prompts",
+        "Higher temperature",
+        "Disabling logging"
+       ]
+      }
+     ],
+     "iv": [
+      {
+       "q": "How do you cut LLM costs in production?",
+       "a": "Cache repeated calls, route simple tasks to smaller models, trim context, batch work and set budgets and alerts."
+      },
+      {
+       "q": "What would you log for an AI service?",
+       "a": "Request id, latency, token counts, model, tool calls, errors and guardrail triggers, without sensitive data."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Logging, monitoring & distributed tracing",
+       "days": 1,
+       "topics": "Structured logs, metrics, traces, alerts"
+      },
+      {
+       "name": "Caching, rate limiting, cost optimization & application security",
+       "days": 1,
+       "topics": "Cutting latency and LLM costs, securing the app"
+      }
+     ]
+    },
+    {
+     "slug": "p9pj",
+     "name": "Phase project: deploy your multi-agent app",
+     "primary": "TechWorld with Nana",
+     "backup": "KodeKloud",
+     "extra": "",
+     "docs": "",
+     "mcq": [],
+     "iv": [
+      {
+       "q": "Walk through how your app is deployed.",
+       "a": "Source to image to registry to AWS service, with environment config, secrets, logs and rollback."
+      },
+      {
+       "q": "How do you monitor it in production?",
+       "a": "Health checks, logs, metrics, traces, alerts and cost tracking."
+      }
+     ],
+     "concepts": [
+      {
+       "name": "Dockerize, deploy on AWS, add CI/CD & monitoring",
+       "days": 4,
+       "topics": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "placement": {
+  "skills": [
+   {
+    "slug": "dsa",
+    "name": "DSA",
+    "primary": "NeetCode",
+    "backup": "Striver",
+    "extra": "",
+    "docs": "https://neetcode.io/roadmap",
+    "mcq": [
+     {
+      "q": "What is the time complexity of binary search?",
+      "correct": "O(log n)",
+      "wrong": [
+       "O(n)",
+       "O(n log n)",
+       "O(1)"
+      ]
+     },
+     {
+      "q": "Which data structure gives average O(1) lookup by key?",
+      "correct": "Hash map",
+      "wrong": [
+       "Linked list",
+       "Stack",
+       "Queue"
+      ]
+     },
+     {
+      "q": "Which technique suits \"longest substring with k distinct characters\"?",
+      "correct": "Sliding window",
+      "wrong": [
+       "Binary search on a tree",
+       "Topological sort",
+       "Union-find"
+      ]
+     },
+     {
+      "q": "Which structure does BFS use?",
+      "correct": "Queue",
+      "wrong": [
+       "Stack",
+       "Heap",
+       "Trie"
+      ]
+     },
+     {
+      "q": "A top-down DP solution adds what to plain recursion?",
+      "correct": "Memoization",
+      "wrong": [
+       "More loops",
+       "Sorting",
+       "Hashing keys only"
+      ]
+     }
+    ],
+    "iv": [
+     {
+      "q": "How do you approach an unseen DSA problem?",
+      "a": "Clarify, work an example, state brute force, optimize with a pattern, code, then test edge cases and give complexity."
+     },
+     {
+      "q": "Explain two pointers and when it works.",
+      "a": "Two indices move through a sorted or structured sequence to avoid nested loops, e.g. pair sum or removing duplicates."
+     },
+     {
+      "q": "BFS vs DFS?",
+      "a": "BFS explores level by level (shortest path in unweighted graphs); DFS goes deep first (cycle detection, backtracking)."
+     },
+     {
+      "q": "How do you recognise a DP problem?",
+      "a": "Overlapping subproblems and optimal substructure: define state, transition and base case."
+     }
+    ],
+    "concepts": [
+     {
+      "name": "Arrays & strings",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Hash maps",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Two pointers",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Sliding window",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Searching, sorting & binary search",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Linked lists",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Stacks & queues",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Recursion & backtracking",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Trees & binary search trees",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Heaps & priority queues",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Graphs: BFS & DFS",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Graphs: topological sort & union-find",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Dynamic programming: 1D",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Dynamic programming: 2D",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Greedy & intervals",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Tries & bit manipulation",
+      "days": 1,
+      "topics": ""
+     }
+    ]
+   },
+   {
+    "slug": "oopi",
+    "name": "OOP concepts",
+    "primary": "Gate Smashers",
+    "backup": "freeCodeCamp",
+    "extra": "",
+    "docs": "",
+    "mcq": [
+     {
+      "q": "Which OOP principle hides internal state behind methods?",
+      "correct": "Encapsulation",
+      "wrong": [
+       "Inheritance",
+       "Recursion",
+       "Serialization"
+      ]
+     },
+     {
+      "q": "Polymorphism lets you...",
+      "correct": "Treat different types through one interface",
+      "wrong": [
+       "Copy objects faster",
+       "Avoid classes",
+       "Skip constructors"
+      ]
+     }
+    ],
+    "iv": [
+     {
+      "q": "Explain the four pillars of OOP.",
+      "a": "Encapsulation, abstraction, inheritance and polymorphism, with a short example for each."
+     },
+     {
+      "q": "What are the SOLID principles?",
+      "a": "Single responsibility, open-closed, Liskov substitution, interface segregation and dependency inversion."
+     }
+    ],
+    "concepts": [
+     {
+      "name": "OOP concepts: pillars & SOLID",
+      "days": 1,
+      "topics": ""
+     }
+    ]
+   },
+   {
+    "slug": "sql",
+    "name": "SQL for interviews",
+    "primary": "Alex The Analyst",
+    "backup": "freeCodeCamp",
+    "extra": "",
+    "docs": "",
+    "mcq": [
+     {
+      "q": "Which clause filters rows before grouping?",
+      "correct": "WHERE",
+      "wrong": [
+       "HAVING",
+       "ORDER BY",
+       "LIMIT"
+      ]
+     },
+     {
+      "q": "What does a LEFT JOIN keep?",
+      "correct": "All rows from the left table",
+      "wrong": [
+       "Only matching rows",
+       "All rows from the right only",
+       "No rows"
+      ]
+     }
+    ],
+    "iv": [
+     {
+      "q": "Find the second highest salary.",
+      "a": "Use DENSE_RANK() OVER (ORDER BY salary DESC) and pick rank 2, or a subquery with MAX below the maximum."
+     },
+     {
+      "q": "Delete duplicate rows.",
+      "a": "Use ROW_NUMBER() partitioned by the duplicate columns and delete rows with number above 1."
+     }
+    ],
+    "concepts": [
+     {
+      "name": "SQL: joins & aggregations",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "SQL: subqueries, CTEs & window functions",
+      "days": 1,
+      "topics": ""
+     }
+    ]
+   },
+   {
+    "slug": "dbi",
+    "name": "DBMS for interviews",
+    "primary": "Gate Smashers",
+    "backup": "Neso Academy",
+    "extra": "",
+    "docs": "",
+    "mcq": [
+     {
+      "q": "Which normal form removes partial dependencies?",
+      "correct": "2NF",
+      "wrong": [
+       "1NF",
+       "Only BCNF",
+       "None"
+      ]
+     },
+     {
+      "q": "What does the isolation property prevent?",
+      "correct": "Concurrent transactions interfering",
+      "wrong": [
+       "Disk failure",
+       "Slow queries",
+       "Duplicate indexes"
+      ]
+     }
+    ],
+    "iv": [
+     {
+      "q": "What is an index and how does it work?",
+      "a": "A sorted structure (usually a B-tree) letting the DB find rows without scanning the table, at write and storage cost."
+     },
+     {
+      "q": "Explain deadlock and prevention.",
+      "a": "Transactions wait on each other's locks; prevent with consistent lock ordering, timeouts and short transactions."
+     }
+    ],
+    "concepts": [
+     {
+      "name": "DBMS: normalization & ER modelling",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "DBMS: transactions, ACID & indexing",
+      "days": 1,
+      "topics": ""
+     }
+    ]
+   },
+   {
+    "slug": "os",
+    "name": "Operating systems",
+    "primary": "Neso Academy",
+    "backup": "Gate Smashers",
+    "extra": "",
+    "docs": "",
+    "mcq": [
+     {
+      "q": "Process vs thread?",
+      "correct": "Threads share memory inside a process; processes have separate memory",
+      "wrong": [
+       "They are identical",
+       "Processes share memory by default",
+       "Threads cannot run concurrently"
+      ]
+     },
+     {
+      "q": "What causes a deadlock?",
+      "correct": "Circular wait for resources",
+      "wrong": [
+       "Too much RAM",
+       "Fast CPUs",
+       "Large files"
+      ]
+     },
+     {
+      "q": "What does paging solve?",
+      "correct": "External fragmentation in memory allocation",
+      "wrong": [
+       "Slow networks",
+       "Disk encryption",
+       "Thread creation"
+      ]
+     }
+    ],
+    "iv": [
+     {
+      "q": "Name the four conditions for deadlock.",
+      "a": "Mutual exclusion, hold and wait, no preemption, circular wait."
+     },
+     {
+      "q": "Explain virtual memory.",
+      "a": "Each process sees its own address space; the OS maps pages to RAM or disk, enabling isolation and larger-than-RAM programs."
+     }
+    ],
+    "concepts": [
+     {
+      "name": "OS: processes & threads",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "OS: memory management & scheduling",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "OS: deadlocks & synchronization",
+      "days": 1,
+      "topics": ""
+     }
+    ]
+   },
+   {
+    "slug": "cn",
+    "name": "Computer networks",
+    "primary": "Gate Smashers",
+    "backup": "Neso Academy",
+    "extra": "",
+    "docs": "",
+    "mcq": [
+     {
+      "q": "TCP vs UDP?",
+      "correct": "TCP is reliable and ordered; UDP is faster with no guarantees",
+      "wrong": [
+       "UDP is reliable",
+       "TCP has no handshake",
+       "They are the same"
+      ]
+     },
+     {
+      "q": "What does DNS do?",
+      "correct": "Resolves domain names to IP addresses",
+      "wrong": [
+       "Encrypts traffic",
+       "Assigns MAC addresses",
+       "Routes packets"
+      ]
+     }
+    ],
+    "iv": [
+     {
+      "q": "What happens when you type a URL in a browser?",
+      "a": "DNS lookup, TCP (and TLS) handshake, HTTP request, server response, then rendering."
+     },
+     {
+      "q": "What is the TCP three-way handshake?",
+      "a": "SYN, SYN-ACK, ACK to establish a connection."
+     }
+    ],
+    "concepts": [
+     {
+      "name": "Networks: OSI, TCP/IP & TCP vs UDP",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Networks: HTTP, DNS, HTTPS & WebSockets",
+      "days": 1,
+      "topics": ""
+     }
+    ]
+   },
+   {
+    "slug": "se",
+    "name": "Software engineering, testing & design patterns",
+    "primary": "Gaurav Sen",
+    "backup": "freeCodeCamp",
+    "extra": "",
+    "docs": "",
+    "mcq": [
+     {
+      "q": "Which pattern ensures a class has one instance?",
+      "correct": "Singleton",
+      "wrong": [
+       "Factory",
+       "Observer",
+       "Decorator"
+      ]
+     },
+     {
+      "q": "What does a unit test check?",
+      "correct": "One small piece of logic in isolation",
+      "wrong": [
+       "The whole deployed system",
+       "Network speed",
+       "Browser rendering only"
+      ]
+     }
+    ],
+    "iv": [
+     {
+      "q": "Name three design patterns you have used and why.",
+      "a": "Pick real examples: Factory for object creation, Observer for events, Strategy for swappable behavior."
+     },
+     {
+      "q": "How do you debug a failing production issue?",
+      "a": "Reproduce, read logs and traces, form a hypothesis, isolate with tests, fix, then add a regression test."
+     }
+    ],
+    "concepts": [
+     {
+      "name": "Software engineering, debugging & testing",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Design patterns & low-level design",
+      "days": 1,
+      "topics": ""
+     }
+    ]
+   },
+   {
+    "slug": "sd",
+    "name": "System design, distributed systems & event-driven architecture",
+    "primary": "Gaurav Sen",
+    "backup": "freeCodeCamp",
+    "extra": "",
+    "docs": "",
+    "mcq": [
+     {
+      "q": "What does a load balancer do?",
+      "correct": "Distributes requests across servers",
+      "wrong": [
+       "Stores files",
+       "Encrypts disks",
+       "Compiles code"
+      ]
+     },
+     {
+      "q": "What is sharding?",
+      "correct": "Splitting data across multiple databases",
+      "wrong": [
+       "Copying data for backup",
+       "Compressing indexes",
+       "Caching in the browser"
+      ]
+     },
+     {
+      "q": "What does a cache mainly reduce?",
+      "correct": "Latency and database load",
+      "wrong": [
+       "Disk size",
+       "Code size",
+       "Network cables"
+      ]
+     },
+     {
+      "q": "What does Kafka mainly provide?",
+      "correct": "A durable, scalable event log for streaming data",
+      "wrong": [
+       "A CSS framework",
+       "A relational database",
+       "A container runtime"
+      ]
+     }
+    ],
+    "iv": [
+     {
+      "q": "Design a URL shortener.",
+      "a": "Generate unique short keys (counter or hash with base62), store key to URL, cache hot keys, handle redirects with 301/302, and scale reads with replicas."
+     },
+     {
+      "q": "How do you scale a read-heavy system?",
+      "a": "Caching, read replicas, CDN, denormalized views and horizontal scaling behind a load balancer."
+     },
+     {
+      "q": "CAP theorem in one minute?",
+      "a": "During a partition you must choose between consistency and availability."
+     },
+     {
+      "q": "What is event-driven architecture and where does Kafka fit?",
+      "a": "Services communicate through events instead of direct calls; Kafka is a durable log that decouples producers and consumers and enables replay."
+     }
+    ],
+    "concepts": [
+     {
+      "name": "System design basics: scalability, caching & load balancing",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "System design: databases at scale",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Event-driven architecture, queues, Kafka & microservices",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Distributed systems fundamentals & API security",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "System design case studies",
+      "days": 1,
+      "topics": ""
+     }
+    ]
+   },
+   {
+    "slug": "dsa2",
+    "name": "Advanced DSA (Striver)",
+    "primary": "Striver",
+    "backup": "NeetCode",
+    "extra": "",
+    "docs": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2",
+    "mcq": [
+     {
+      "q": "What problem does Dijkstra's algorithm solve?",
+      "correct": "Shortest paths with non-negative weights",
+      "wrong": [
+       "Sorting",
+       "String matching",
+       "Minimum spanning tree only"
+      ]
+     },
+     {
+      "q": "What does union-find support efficiently?",
+      "correct": "Connectivity queries between components",
+      "wrong": [
+       "Sorting",
+       "Range sums only",
+       "Prefix matching"
+      ]
+     }
+    ],
+    "iv": [
+     {
+      "q": "Dijkstra vs Bellman-Ford?",
+      "a": "Dijkstra is faster but needs non-negative weights; Bellman-Ford handles negative edges and detects negative cycles."
+     },
+     {
+      "q": "Explain the knapsack DP.",
+      "a": "State dp[i][w] is best value using first i items with capacity w; take or skip each item."
+     }
+    ],
+    "concepts": [
+     {
+      "name": "Striver A2Z: advanced patterns",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Striver A2Z: hard graphs & DP",
+      "days": 1,
+      "topics": ""
+     }
+    ]
+   },
+   {
+    "slug": "mock",
+    "name": "Mock interviews & career prep",
+    "primary": "InterviewBit",
+    "backup": "Gaurav Sen",
+    "extra": "",
+    "docs": "https://www.interviewbit.com/",
+    "mcq": [
+     {
+      "q": "In STAR, what does the \"A\" stand for?",
+      "correct": "Action",
+      "wrong": [
+       "Answer",
+       "Audience",
+       "Argument"
+      ]
+     },
+     {
+      "q": "Best habit during a coding interview?",
+      "correct": "Think aloud and clarify requirements first",
+      "wrong": [
+       "Code silently immediately",
+       "Skip edge cases",
+       "Avoid testing"
+      ]
+     }
+    ],
+    "iv": [
+     {
+      "q": "Tell me about yourself (AI full-stack profile).",
+      "a": "Two lines on background, one on projects (RAG, multi-agent), one on what you want next."
+     },
+     {
+      "q": "Describe a time you resolved a team conflict.",
+      "a": "Use STAR: situation, task, action you took and the measurable result."
+     },
+     {
+      "q": "Why this company?",
+      "a": "Connect their product and engineering challenges to your projects and skills."
+     },
+     {
+      "q": "How will you pitch your five portfolio projects?",
+      "a": "Lead with the multi-agent system, then RAG and the full-stack SaaS; for each give problem, architecture, hardest challenge and result."
+     }
+    ],
+    "concepts": [
+     {
+      "name": "Mock interviews: DSA & CS fundamentals",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Mock interviews: system design & LLD",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Resume, GitHub, portfolio & behavioural prep",
+      "days": 1,
+      "topics": ""
+     },
+     {
+      "name": "Company prep (Amazon, Microsoft, Salesforce, Zoho, Freshworks, AI-engineer roles) & final mocks",
+      "days": 1,
+      "topics": ""
+     }
+    ]
+   }
+  ]
+ },
+ "kv": {
+  "CAL": [
+   [
+    1,
+    2,
+    "Python",
+    "Small Python programs"
+   ],
+   [
+    3,
+    5,
+    "Advanced Python, Git, DSA",
+    "Python mini-project"
+   ],
+   [
+    6,
+    7,
+    "HTML, CSS",
+    "Responsive website"
+   ],
+   [
+    8,
+    10,
+    "JavaScript, TypeScript, React",
+    "AI chat frontend"
+   ],
+   [
+    11,
+    12,
+    "FastAPI, REST APIs",
+    "Backend application"
+   ],
+   [
+    13,
+    15,
+    "PostgreSQL, MongoDB, Redis",
+    "Full-stack application"
+   ],
+   [
+    16,
+    18,
+    "Statistics, Pandas, ML",
+    "ML prediction model"
+   ],
+   [
+    19,
+    20,
+    "Deep Learning, NLP",
+    "Text classification"
+   ],
+   [
+    21,
+    22,
+    "LLMs, prompt engineering",
+    "LLM assistant"
+   ],
+   [
+    23,
+    24,
+    "Function calling, APIs",
+    "Tool-enabled chatbot"
+   ],
+   [
+    25,
+    27,
+    "RAG and vector databases",
+    "PDF assistant"
+   ],
+   [
+    28,
+    30,
+    "LangChain, LangGraph",
+    "Stateful agent"
+   ],
+   [
+    31,
+    33,
+    "MCP, multi-agent systems",
+    "Multi-agent research assistant"
+   ],
+   [
+    34,
+    35,
+    "Evaluation and guardrails",
+    "Reliable agent workflow"
+   ],
+   [
+    36,
+    37,
+    "Docker, AWS",
+    "Deployed application"
+   ],
+   [
+    38,
+    39,
+    "MLOps and placement",
+    "Final portfolio and interviews"
+   ]
+  ],
+  "BOOKMARKS": [
+   [
+    "Krish Naik: AI learning library",
+    "Python, statistics, ML, deep learning, RAG, Agentic AI and LLMOps.",
+    "https://www.youtube.com/@krishnaik06"
+   ],
+   [
+    "freeCodeCamp",
+    "Long-form programming and project courses.",
+    "https://www.youtube.com/@freecodecamp"
+   ],
+   [
+    "CampusX",
+    "Hindi Data Science and ML learning.",
+    "https://www.youtube.com/@campusx-official"
+   ],
+   [
+    "LangChain Academy",
+    "Official LangChain and LangGraph learning.",
+    "https://academy.langchain.com/"
+   ],
+   [
+    "Striver A2Z DSA (takeUforward)",
+    "Structured coding interview preparation.",
+    "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2"
+   ]
+  ],
+  "TIERS": [
+   [
+    "Tier 1: master these",
+    "Python, DSA, SQL, JavaScript, TypeScript, React, FastAPI, PostgreSQL, Git/GitHub, REST APIs, LLM APIs, RAG, LangGraph, Docker"
+   ],
+   [
+    "Tier 2: learn practically",
+    "Next.js, Redis, MongoDB, LangChain, ChromaDB, Qdrant, MCP, AWS, GitHub Actions, PyTorch, LangSmith, Linux, Pydantic, Pytest"
+   ],
+   [
+    "Tier 3: advanced, later",
+    "Kubernetes, A2A, CrewAI, Agno, Google ADK, LlamaIndex, MLflow, Kafka, OpenTelemetry, AWS Bedrock, LoRA, QLoRA, Unsloth, Terraform"
+   ]
+  ],
+  "PORT": [
+   [
+    "Full-Stack Task Management SaaS",
+    "React, TypeScript, FastAPI, PostgreSQL",
+    "Essential"
+   ],
+   [
+    "AI Document Assistant",
+    "RAG, LangChain, ChromaDB",
+    "Essential"
+   ],
+   [
+    "AI Data Analyst Copilot",
+    "Python, Pandas, FastAPI, React",
+    "Essential"
+   ],
+   [
+    "Multi-Agent Research Assistant",
+    "LangGraph, MCP, LLM APIs",
+    "Essential"
+   ],
+   [
+    "Enterprise AI Automation Platform",
+    "Multi-agent, Redis, Docker, AWS",
+    "Advanced"
+   ]
+  ],
+  "PROJQ": [
+   [
+    "Why did you choose this architecture?",
+    "Name the alternatives you rejected and the trade-off that decided it."
+   ],
+   [
+    "How does the frontend communicate with the backend?",
+    "REST or WebSocket, auth header, error handling, streaming for chat."
+   ],
+   [
+    "How is data stored?",
+    "Which database for which data, schema, indexes, caching and backups."
+   ],
+   [
+    "How does the AI model work?",
+    "Which model and why, prompts, context, retrieval, cost and latency choices."
+   ],
+   [
+    "How do agents use tools?",
+    "Tool schemas, selection, validation of arguments, handling results and failures."
+   ],
+   [
+    "How do you handle errors?",
+    "Retries with backoff, fallbacks, guardrails, user-facing messages, logging."
+   ],
+   [
+    "How do you secure the application?",
+    "AuthN/AuthZ, input validation, prompt-injection defenses, secrets, least privilege."
+   ],
+   [
+    "How did you test and deploy it?",
+    "Unit, integration and eval tests, Docker, CI/CD, monitoring and rollback."
+   ]
+  ],
+  "CHK": [
+   [
+    "1. Programming and software engineering",
+    [
+     [
+      "Python fundamentals and advanced Python",
+      [
+       "py",
+       "apy"
+      ]
+     ],
+     [
+      "OOP and asynchronous programming",
+      [
+       "apy",
+       "oopi"
+      ]
+     ],
+     [
+      "DSA and problem solving",
+      [
+       "dsa"
+      ]
+     ],
+     [
+      "DBMS, OS and Computer Networks",
+      [
+       "dbi",
+       "os",
+       "cn"
+      ]
+     ],
+     [
+      "Git, GitHub and Linux",
+      [
+       "git",
+       "linux"
+      ]
+     ]
+    ]
+   ],
+   [
+    "2. Full-Stack development",
+    [
+     [
+      "HTML, CSS and JavaScript",
+      [
+       "html",
+       "js"
+      ]
+     ],
+     [
+      "TypeScript and React",
+      [
+       "ts",
+       "react"
+      ]
+     ],
+     [
+      "Next.js fundamentals",
+      [
+       "next"
+      ]
+     ],
+     [
+      "FastAPI and REST APIs",
+      [
+       "rest",
+       "fapi"
+      ]
+     ],
+     [
+      "PostgreSQL, MongoDB and Redis",
+      [
+       "pg",
+       "mongo",
+       "redis"
+      ]
+     ],
+     [
+      "Authentication and testing",
+      [
+       "pyt",
+       "bk"
+      ]
+     ]
+    ]
+   ],
+   [
+    "3. AI and Machine Learning",
+    [
+     [
+      "Statistics and data analysis",
+      [
+       "stat",
+       "ds"
+      ]
+     ],
+     [
+      "Machine Learning and evaluation",
+      [
+       "ml"
+      ]
+     ],
+     [
+      "Deep Learning and NLP",
+      [
+       "dl",
+       "nlp"
+      ]
+     ],
+     [
+      "LLM APIs and prompt engineering",
+      [
+       "api",
+       "pe"
+      ]
+     ],
+     [
+      "Embeddings and semantic search",
+      [
+       "llm",
+       "vdb"
+      ]
+     ],
+     [
+      "RAG and vector databases",
+      [
+       "rag",
+       "vdb"
+      ]
+     ]
+    ]
+   ],
+   [
+    "4. Agentic AI",
+    [
+     [
+      "LangGraph and agent orchestration",
+      [
+       "lg",
+       "lca"
+      ]
+     ],
+     [
+      "Planning and reasoning",
+      [
+       "agf"
+      ]
+     ],
+     [
+      "Memory and state management",
+      [
+       "mem"
+      ]
+     ],
+     [
+      "Function calling and MCP",
+      [
+       "mcp"
+      ]
+     ],
+     [
+      "Multi-agent systems and A2A",
+      [
+       "maf",
+       "crew",
+       "oasdk"
+      ]
+     ],
+     [
+      "Human-in-the-loop and guardrails",
+      [
+       "gr"
+      ]
+     ]
+    ]
+   ],
+   [
+    "5. Production and placement",
+    [
+     [
+      "Docker and AWS",
+      [
+       "docker",
+       "aws"
+      ]
+     ],
+     [
+      "CI/CD and GitHub Actions",
+      [
+       "cicd"
+      ]
+     ],
+     [
+      "Observability and LLM evaluation",
+      [
+       "eval",
+       "ls",
+       "lf",
+       "otel"
+      ]
+     ],
+     [
+      "Five deployed portfolio projects",
+      []
+     ],
+     [
+      "Resume and GitHub readiness",
+      [
+       "mock"
+      ]
+     ],
+     [
+      "DSA and technical mock interviews",
+      [
+       "dsa2",
+       "mock"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "METHOD": [
+   "Watch one lesson and understand the concept.",
+   "Write the code yourself in VS Code.",
+   "Repeat the code without looking at the video.",
+   "Solve 3 to 5 exercises.",
+   "Build a small practical feature.",
+   "Push your work to GitHub.",
+   "Explain what you learned in simple English."
+  ],
+  "RULES": [
+   "Learn React, not Angular, at the same time.",
+   "Choose FastAPI first, not Django at the same time.",
+   "Choose LangGraph first, not LangChain, CrewAI, Agno and LangGraph together.",
+   "Start with ChromaDB, not Pinecone, ChromaDB and Qdrant together.",
+   "Start with AWS, not AWS, Azure and GCP together.",
+   "Do not skip DSA because you want to become an AI engineer.",
+   "Do not skip frontend because your course focuses on AI.",
+   "Follow the primary teacher first. Use the backup only when a concept is unclear."
+  ],
+  "SPECIAL": [
+   [
+    "ReAct and planning",
+    "Krish Naik"
+   ],
+   [
+    "Function calling",
+    "OpenAI Developers"
+   ],
+   [
+    "Agent memory",
+    "LangGraph official"
+   ],
+   [
+    "MCP",
+    "MCP official channel"
+   ],
+   [
+    "A2A",
+    "Google Developers"
+   ],
+   [
+    "OpenAI Agents SDK",
+    "OpenAI Developers"
+   ],
+   [
+    "Google ADK",
+    "Google for Developers"
+   ],
+   [
+    "Multi-agent architecture",
+    "LangGraph and CrewAI"
+   ],
+   [
+    "Human-in-the-loop",
+    "LangGraph official"
+   ]
+  ],
+  "ORDER14": [
+   [
+    "Python",
+    "Corey Schafer"
+   ],
+   [
+    "DSA",
+    "NeetCode + Striver"
+   ],
+   [
+    "HTML, CSS, JavaScript",
+    "SuperSimpleDev"
+   ],
+   [
+    "React and TypeScript",
+    "Codevolution"
+   ],
+   [
+    "FastAPI and backend",
+    "BugBytes"
+   ],
+   [
+    "SQL and DBMS",
+    "Gate Smashers + Alex The Analyst"
+   ],
+   [
+    "Statistics and ML",
+    "CampusX + StatQuest"
+   ],
+   [
+    "Deep Learning",
+    "Krish Naik + Aladdin Persson"
+   ],
+   [
+    "Generative AI",
+    "Krish Naik"
+   ],
+   [
+    "RAG",
+    "Krish Naik + LangChain"
+   ],
+   [
+    "Agentic AI",
+    "Krish Naik + LangGraph"
+   ],
+   [
+    "MCP and A2A",
+    "Official MCP + Google Developers"
+   ],
+   [
+    "Docker and Kubernetes",
+    "TechWorld with Nana"
+   ],
+   [
+    "AWS and MLOps",
+    "AWS + DataTalksClub"
+   ]
+  ],
+  "TARGETS": [
+   "Amazon SDE-1",
+   "Microsoft Software Engineer",
+   "Salesforce Software Engineering AMTS",
+   "Zoho Software Developer",
+   "Freshworks Software Engineer",
+   "AI Engineer and GenAI Developer roles at product startups"
+  ],
+  "LONGSPLIT": [
+   [
+    "Monday",
+    "1.5 hours"
+   ],
+   [
+    "Tuesday",
+    "1.5 hours"
+   ],
+   [
+    "Wednesday",
+    "1.5 hours"
+   ],
+   [
+    "Thursday",
+    "1.5 hours"
+   ],
+   [
+    "Friday",
+    "2 hours"
+   ],
+   [
+    "Saturday",
+    "2 hours"
+   ]
+  ],
+  "WEEKPAT": [
+   "Learn new concepts",
+   "Continue video course + coding",
+   "Learn new concepts",
+   "Practical coding",
+   "Finish weekly topics",
+   "Mini-project + DSA test"
+  ],
+  "BLOCKS": [
+   [
+    "v",
+    "Video learning",
+    "Watch one structured course",
+    90
+   ],
+   [
+    "c",
+    "Hands-on coding",
+    "Code everything yourself",
+    90
+   ],
+   [
+    "d",
+    "DSA & placement practice",
+    "LeetCode and interview problems",
+    60
+   ],
+   [
+    "r",
+    "Revision",
+    "Notes, GitHub and interview explanations",
+    30
+   ]
+  ]
+ }
+}
